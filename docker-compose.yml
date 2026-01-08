@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  packet-cleaner:
+    build: .
+    volumes:
+      # Sync current folder so you see the "packet_files" output on your Mac
+      - .:/app
