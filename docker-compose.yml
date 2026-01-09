@@ -1,9 +1,16 @@
-version: '3.8'
 services:
-  packet-cleaner:
-    build: .
+  backend:
+    build: ./backend
     ports:
       - "8000:8000"
     volumes:
-      # Sync current folder so you see the "packet_files" output on your Mac
-      - .:/app
+      - ./backend:/app
+    container_name: packet-backend
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    container_name: packet-frontend

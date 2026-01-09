@@ -1,6 +1,6 @@
 from fastapi import FastAPI, UploadFile, File
 import shutil
-from cleaningpacket import process_pcap
+from backend.cleaningpacket import process_pcap
 from database.models import createTables
 import os
 
