@@ -42,7 +42,9 @@
                       "Item 2": {
                         "MCC_MNC_Digit": "1"
                       }
-                    }
+                    },
+                    "e212.mcc": "405",
+                    "e212.mnc": "86"
                   },
                   "per.enum_index": "1",
                   "cellReservedForOperatorUse": "1"

@@ -1,7 +1,6 @@
 [
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -13,20 +12,20 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:07.819220000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:07.819220000 UTC",
-          "frame.time_epoch": "1767589387.819220000",
+          "frame.time": "2026-01-05T05:03:07.819220000Z",
+          "frame.time_utc": "2026-01-05T05:03:07.819220000Z",
+          "frame.time_epoch": "2026-01-05T05:03:07.819220000Z",
           "frame.offset_shift": "0.000000000",
-          "frame.time_delta": "0.000000000",
-          "frame.time_delta_displayed": "0.000000000",
           "frame.time_relative": "0.000000000",
           "frame.number": "1",
           "frame.len": "70",
           "frame.cap_len": "70",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -87,8 +86,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "5",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -133,7 +134,9 @@
                               "Item 1": {
                                 "lte-rrc.MCC_MNC_Digit": "6"
                               }
-                            }
+                            },
+                            "e212.mcc": "404",
+                            "e212.mnc": "86"
                           },
                           "per.enum_index": "1",
                           "lte-rrc.cellReservedForOperatorUse": "1"
@@ -253,7 +256,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -265,9 +267,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.278646000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.278646000 UTC",
-          "frame.time_epoch": "1767589388.278646000",
+          "frame.time": "2026-01-05T05:03:08.278646000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.278646000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.278646000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.459426000",
           "frame.time_delta_displayed": "0.459426000",
@@ -277,8 +279,10 @@
           "frame.cap_len": "72",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -339,8 +343,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "5",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -385,7 +391,9 @@
                               "Item 1": {
                                 "lte-rrc.MCC_MNC_Digit": "5"
                               }
-                            }
+                            },
+                            "e212.mcc": "404",
+                            "e212.mnc": "45"
                           },
                           "per.enum_index": "1",
                           "lte-rrc.cellReservedForOperatorUse": "1"
@@ -526,7 +534,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -538,9 +545,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.278841000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.278841000 UTC",
-          "frame.time_epoch": "1767589388.278841000",
+          "frame.time": "2026-01-05T05:03:08.278841000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.278841000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.278841000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.000195000",
           "frame.time_delta_displayed": "0.000195000",
@@ -550,8 +557,10 @@
           "frame.cap_len": "72",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -612,8 +621,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "5",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -658,7 +669,9 @@
                               "Item 1": {
                                 "lte-rrc.MCC_MNC_Digit": "5"
                               }
-                            }
+                            },
+                            "e212.mcc": "404",
+                            "e212.mnc": "45"
                           },
                           "per.enum_index": "1",
                           "lte-rrc.cellReservedForOperatorUse": "1"
@@ -815,7 +828,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -827,9 +839,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.278911000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.278911000 UTC",
-          "frame.time_epoch": "1767589388.278911000",
+          "frame.time": "2026-01-05T05:03:08.278911000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.278911000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.278911000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.000070000",
           "frame.time_delta_displayed": "0.000070000",
@@ -839,8 +851,10 @@
           "frame.cap_len": "72",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -901,8 +915,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "5",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -947,7 +963,9 @@
                               "Item 1": {
                                 "lte-rrc.MCC_MNC_Digit": "5"
                               }
-                            }
+                            },
+                            "e212.mcc": "404",
+                            "e212.mnc": "45"
                           },
                           "per.enum_index": "1",
                           "lte-rrc.cellReservedForOperatorUse": "1"
@@ -1088,7 +1106,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -1100,9 +1117,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.718374000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.718374000 UTC",
-          "frame.time_epoch": "1767589388.718374000",
+          "frame.time": "2026-01-05T05:03:08.718374000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.718374000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.718374000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.439463000",
           "frame.time_delta_displayed": "0.439463000",
@@ -1112,8 +1129,10 @@
           "frame.cap_len": "70",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -1174,8 +1193,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "5",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -1223,7 +1244,9 @@
                               "Item 2": {
                                 "lte-rrc.MCC_MNC_Digit": "1"
                               }
-                            }
+                            },
+                            "e212.mcc": "405",
+                            "e212.mnc": "86"
                           },
                           "per.enum_index": "1",
                           "lte-rrc.cellReservedForOperatorUse": "1"
@@ -1369,7 +1392,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -1381,9 +1403,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.718546000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.718546000 UTC",
-          "frame.time_epoch": "1767589388.718546000",
+          "frame.time": "2026-01-05T05:03:08.718546000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.718546000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.718546000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.000172000",
           "frame.time_delta_displayed": "0.000172000",
@@ -1393,8 +1415,10 @@
           "frame.cap_len": "85",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -1455,8 +1479,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "5",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -1658,7 +1684,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -1670,9 +1695,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.718590000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.718590000 UTC",
-          "frame.time_epoch": "1767589388.718590000",
+          "frame.time": "2026-01-05T05:03:08.718590000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.718590000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.718590000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.000044000",
           "frame.time_delta_displayed": "0.000044000",
@@ -1682,8 +1707,10 @@
           "frame.cap_len": "55",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -1744,8 +1771,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "5",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -1811,7 +1840,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -1823,9 +1851,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.718696000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.718696000 UTC",
-          "frame.time_epoch": "1767589388.718696000",
+          "frame.time": "2026-01-05T05:03:08.718696000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.718696000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.718696000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.000106000",
           "frame.time_delta_displayed": "0.000106000",
@@ -1835,8 +1863,10 @@
           "frame.cap_len": "50",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -1897,8 +1927,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "2",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -1934,7 +1966,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -1946,9 +1977,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.718732000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.718732000 UTC",
-          "frame.time_epoch": "1767589388.718732000",
+          "frame.time": "2026-01-05T05:03:08.718732000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.718732000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.718732000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.000036000",
           "frame.time_delta_displayed": "0.000036000",
@@ -1958,8 +1989,10 @@
           "frame.cap_len": "69",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -2020,8 +2053,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "0",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -2227,7 +2262,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -2239,9 +2273,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.718765000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.718765000 UTC",
-          "frame.time_epoch": "1767589388.718765000",
+          "frame.time": "2026-01-05T05:03:08.718765000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.718765000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.718765000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.000033000",
           "frame.time_delta_displayed": "0.000033000",
@@ -2251,8 +2285,10 @@
           "frame.cap_len": "155",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc:nas-eps:ipcp"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc:nas-eps:ipcp",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -2313,8 +2349,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "3",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -2609,7 +2647,7 @@
                               "gsm_a.classmark3.t_gsm_900_assoc_radio_cap_present": "0",
                               "gsm_a.classmark3.downlink_adv_receiver_perf": "1",
                               "gsm_a.classmark3.dtm_enhancements_capability": "1",
-                              "gsm_a.classmark3.dtm_e_gprs_high_mutli_slot_info_present": "0",
+                              "gsm_a.classmark3.dtm_e_gprs_high_multi_slot_info_present": "0",
                               "gsm_a.classmark3.repeated_acch_cap": "1",
                               "gsm_a.classmark3.gsm_710_assoc_radio_cap_present": "0",
                               "gsm_a.classmark3.t_gsm_810_assoc_radio_cap_present": "0",
@@ -2705,7 +2743,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -2717,9 +2754,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.942523000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.942523000 UTC",
-          "frame.time_epoch": "1767589388.942523000",
+          "frame.time": "2026-01-05T05:03:08.942523000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.942523000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.942523000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.223758000",
           "frame.time_delta_displayed": "0.223758000",
@@ -2729,8 +2766,10 @@
           "frame.cap_len": "53",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc:nas-eps"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc:nas-eps",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -2791,8 +2830,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "1",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
@@ -2851,7 +2892,6 @@
   },
   {
     "_index": "packets-2026-01-05",
-    "_type": "doc",
     "_score": null,
     "_source": {
       "layers": {
@@ -2863,9 +2903,9 @@
             "frame.interface_description": "Standard input"
           },
           "frame.encap_type": "129",
-          "frame.time": "Jan  5, 2026 05:03:08.942721000 UTC",
-          "frame.time_utc": "Jan  5, 2026 05:03:08.942721000 UTC",
-          "frame.time_epoch": "1767589388.942721000",
+          "frame.time": "2026-01-05T05:03:08.942721000Z",
+          "frame.time_utc": "2026-01-05T05:03:08.942721000Z",
+          "frame.time_epoch": "2026-01-05T05:03:08.942721000Z",
           "frame.offset_shift": "0.000000000",
           "frame.time_delta": "0.000198000",
           "frame.time_delta_displayed": "0.000198000",
@@ -2875,8 +2915,10 @@
           "frame.cap_len": "46",
           "frame.marked": "0",
           "frame.ignored": "0",
-          "frame.protocols": "ip:udp:gsmtap:lte_rrc"
+          "frame.protocols": "raw:ip:udp:gsmtap:lte_rrc",
+          "frame.encoding": "0"
         },
+        "raw": "Raw packet data",
         "ip": {
           "ip.version": "4",
           "ip.hdr_len": "20",
@@ -2937,8 +2979,10 @@
           "gsmtap.signal_dbm": "0",
           "gsmtap.snr_db": "0",
           "gsmtap.frame_nr": "0",
+          "gsmtap.lte_rrc_chan_type": "1",
           "gsmtap.antenna": "0",
-          "gsmtap.sub_slot": "0"
+          "gsmtap.sub_slot": "0",
+          "gsmtap.res": "0"
         },
         "lte_rrc": {
           "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
