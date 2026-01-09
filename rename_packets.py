@@ -1,5 +1,6 @@
 import os
 import json
+from database.models import createTables
 
 # Configuration: Set this to the folder containing your packet files
 folder_path = 'packet_files' 
@@ -132,4 +133,5 @@ def main():
             print(f"[ERR] Error processing {filename}: {e}")
 
 if __name__ == "__main__":
+    createTables()
     main()
