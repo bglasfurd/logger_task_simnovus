@@ -9,5 +9,8 @@ def createTables():
             filename TEXT,
             time FLOAT,
             info TEXT,
-            json TEXT)               
+            json_content TEXT)               
     """)
+
+    conn.commit()
+    conn.close()

@@ -2,7 +2,7 @@ import json
 import os
 import subprocess
 import shutil
-
+from database import models
 # ================= TSHARK DETECTION =================
 
 possible_paths = [
@@ -212,4 +212,5 @@ def process_pcap(input_pcap: str):
 if __name__ == "__main__":
     # Ensure this filename matches your actual file
     result = process_pcap("Airtel-log's.pcap  .pcapng")
+    models.createTables()
     print(json.dumps(result, indent=2))

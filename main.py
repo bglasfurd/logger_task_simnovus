@@ -2,7 +2,6 @@ from fastapi import FastAPI, UploadFile, File
 import shutil
 import os
 import uuid
-
 from cleaningpacket import process_pcap
 
 app = FastAPI()
