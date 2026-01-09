@@ -1,0 +1,423 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "52.610650000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "DL_DCCH_Message_element": {
+    "per.choice_index": "0",
+    "dL_DCCH_Message.message": "0",
+    "dL_DCCH_Message.message_tree": {
+      "per.choice_index": "4",
+      "c1": "4",
+      "c1_tree": {
+        "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+        "rrcConnectionReconfiguration_element": {
+          "rrc_TransactionIdentifier": "0",
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "rrcConnectionReconfiguration_r8_element": {
+                "per.optional_field_bit": "0",
+                "measConfig_element": {
+                  "per.extension_bit": "0",
+                  "per.optional_field_bit": "1",
+                  "per.sequence_of_length": "7",
+                  "measObjectToAddModList": "1",
+                  "measObjectToAddModList_tree": {
+                    "Item 0": {
+                      "MeasObjectToAddMod_element": {
+                        "measObjectId": "4",
+                        "per.extension_bit": "0",
+                        "per.choice_index": "0",
+                        "measObject": "0",
+                        "measObject_tree": {
+                          "measObjectEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "carrierFreq": "38948",
+                            "per.enum_index": "5",
+                            "allowedMeasBandwidth": "5",
+                            "presenceAntennaPort1": "1",
+                            "neighCellConfig": "1"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "reportConfigToRemoveList": "1",
+                  "reportConfigToRemoveList_tree": {
+                    "Item 0": {
+                      "ReportConfigId": "2"
+                    }
+                  },
+                  "reportConfigToAddModList": "7",
+                  "reportConfigToAddModList_tree": {
+                    "Item 0": {
+                      "ReportConfigToAddMod_element": {
+                        "reportConfigId": "1",
+                        "per.choice_index": "0",
+                        "reportConfig": "0",
+                        "reportConfig_tree": {
+                          "reportConfigEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.choice_index": "0",
+                            "triggerType": "0",
+                            "triggerType_tree": {
+                              "event_element": {
+                                "per.extension_bit": "0",
+                                "per.choice_index": "2",
+                                "eventId": "2",
+                                "eventId_tree": {
+                                  "eventA3_element": {
+                                    "a3_Offset": "6",
+                                    "reportOnLeave": "0"
+                                  }
+                                },
+                                "hysteresis": "2",
+                                "per.enum_index": "7",
+                                "timeToTrigger": "7"
+                              }
+                            },
+                            "per.enum_index": "3",
+                            "triggerQuantity": "1",
+                            "reportQuantity": "1",
+                            "maxReportCells": "8",
+                            "reportInterval": "1",
+                            "reportAmount": "3"
+                          }
+                        }
+                      }
+                    },
+                    "Item 1": {
+                      "ReportConfigToAddMod_element": {
+                        "reportConfigId": "3",
+                        "per.choice_index": "0",
+                        "reportConfig": "0",
+                        "reportConfig_tree": {
+                          "reportConfigEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.choice_index": "0",
+                            "triggerType": "0",
+                            "triggerType_tree": {
+                              "event_element": {
+                                "per.extension_bit": "0",
+                                "per.choice_index": "3",
+                                "eventId": "3",
+                                "eventId_tree": {
+                                  "eventA4_element": {
+                                    "per.choice_index": "0",
+                                    "a4_Threshold": "0",
+                                    "a4_Threshold_tree": {
+                                      "threshold_RSRP": "27"
+                                    }
+                                  }
+                                },
+                                "hysteresis": "0",
+                                "per.enum_index": "9",
+                                "timeToTrigger": "9"
+                              }
+                            },
+                            "per.enum_index": "3",
+                            "triggerQuantity": "0",
+                            "reportQuantity": "1",
+                            "maxReportCells": "8",
+                            "reportInterval": "1",
+                            "reportAmount": "3"
+                          }
+                        }
+                      }
+                    },
+                    "Item 2": {
+                      "ReportConfigToAddMod_element": {
+                        "reportConfigId": "4",
+                        "per.choice_index": "0",
+                        "reportConfig": "0",
+                        "reportConfig_tree": {
+                          "reportConfigEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.choice_index": "0",
+                            "triggerType": "0",
+                            "triggerType_tree": {
+                              "event_element": {
+                                "per.extension_bit": "0",
+                                "per.choice_index": "3",
+                                "eventId": "3",
+                                "eventId_tree": {
+                                  "eventA4_element": {
+                                    "per.choice_index": "0",
+                                    "a4_Threshold": "0",
+                                    "a4_Threshold_tree": {
+                                      "threshold_RSRP": "27"
+                                    }
+                                  }
+                                },
+                                "hysteresis": "0",
+                                "per.enum_index": "9",
+                                "timeToTrigger": "9"
+                              }
+                            },
+                            "per.enum_index": "3",
+                            "triggerQuantity": "0",
+                            "reportQuantity": "1",
+                            "maxReportCells": "8",
+                            "reportInterval": "1",
+                            "reportAmount": "3"
+                          }
+                        }
+                      }
+                    },
+                    "Item 3": {
+                      "ReportConfigToAddMod_element": {
+                        "reportConfigId": "5",
+                        "per.choice_index": "0",
+                        "reportConfig": "0",
+                        "reportConfig_tree": {
+                          "reportConfigEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.choice_index": "0",
+                            "triggerType": "0",
+                            "triggerType_tree": {
+                              "event_element": {
+                                "per.extension_bit": "0",
+                                "per.choice_index": "0",
+                                "eventId": "0",
+                                "eventId_tree": {
+                                  "eventA1_element": {
+                                    "per.choice_index": "1",
+                                    "a1_Threshold": "1",
+                                    "a1_Threshold_tree": {
+                                      "threshold_RSRQ": "30"
+                                    }
+                                  }
+                                },
+                                "hysteresis": "2",
+                                "per.enum_index": "7",
+                                "timeToTrigger": "7"
+                              }
+                            },
+                            "per.enum_index": "3",
+                            "triggerQuantity": "1",
+                            "reportQuantity": "1",
+                            "maxReportCells": "8",
+                            "reportInterval": "1",
+                            "reportAmount": "3"
+                          }
+                        }
+                      }
+                    },
+                    "Item 4": {
+                      "ReportConfigToAddMod_element": {
+                        "reportConfigId": "6",
+                        "per.choice_index": "0",
+                        "reportConfig": "0",
+                        "reportConfig_tree": {
+                          "reportConfigEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.choice_index": "0",
+                            "triggerType": "0",
+                            "triggerType_tree": {
+                              "event_element": {
+                                "per.extension_bit": "0",
+                                "per.choice_index": "4",
+                                "eventId": "4",
+                                "eventId_tree": {
+                                  "eventA5_element": {
+                                    "per.choice_index": "1",
+                                    "a5_Threshold1": "1",
+                                    "a5_Threshold1_tree": {
+                                      "threshold_RSRQ": "20"
+                                    },
+                                    "a5_Threshold2": "1",
+                                    "a5_Threshold2_tree": {
+                                      "threshold_RSRQ": "8"
+                                    }
+                                  }
+                                },
+                                "hysteresis": "2",
+                                "per.enum_index": "7",
+                                "timeToTrigger": "7"
+                              }
+                            },
+                            "per.enum_index": "3",
+                            "triggerQuantity": "1",
+                            "reportQuantity": "1",
+                            "maxReportCells": "8",
+                            "reportInterval": "1",
+                            "reportAmount": "3"
+                          }
+                        }
+                      }
+                    },
+                    "Item 5": {
+                      "ReportConfigToAddMod_element": {
+                        "reportConfigId": "7",
+                        "per.choice_index": "0",
+                        "reportConfig": "0",
+                        "reportConfig_tree": {
+                          "reportConfigEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.choice_index": "0",
+                            "triggerType": "0",
+                            "triggerType_tree": {
+                              "event_element": {
+                                "per.extension_bit": "0",
+                                "per.choice_index": "4",
+                                "eventId": "4",
+                                "eventId_tree": {
+                                  "eventA5_element": {
+                                    "per.choice_index": "1",
+                                    "a5_Threshold1": "1",
+                                    "a5_Threshold1_tree": {
+                                      "threshold_RSRQ": "20"
+                                    },
+                                    "a5_Threshold2": "1",
+                                    "a5_Threshold2_tree": {
+                                      "threshold_RSRQ": "12"
+                                    }
+                                  }
+                                },
+                                "hysteresis": "2",
+                                "per.enum_index": "7",
+                                "timeToTrigger": "7"
+                              }
+                            },
+                            "per.enum_index": "3",
+                            "triggerQuantity": "1",
+                            "reportQuantity": "1",
+                            "maxReportCells": "8",
+                            "reportInterval": "1",
+                            "reportAmount": "3"
+                          }
+                        }
+                      }
+                    },
+                    "Item 6": {
+                      "ReportConfigToAddMod_element": {
+                        "reportConfigId": "8",
+                        "per.choice_index": "0",
+                        "reportConfig": "0",
+                        "reportConfig_tree": {
+                          "reportConfigEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.choice_index": "0",
+                            "triggerType": "0",
+                            "triggerType_tree": {
+                              "event_element": {
+                                "per.extension_bit": "0",
+                                "per.choice_index": "4",
+                                "eventId": "4",
+                                "eventId_tree": {
+                                  "eventA5_element": {
+                                    "per.choice_index": "1",
+                                    "a5_Threshold1": "1",
+                                    "a5_Threshold1_tree": {
+                                      "threshold_RSRQ": "26"
+                                    },
+                                    "a5_Threshold2": "1",
+                                    "a5_Threshold2_tree": {
+                                      "threshold_RSRQ": "8"
+                                    }
+                                  }
+                                },
+                                "hysteresis": "2",
+                                "per.enum_index": "7",
+                                "timeToTrigger": "7"
+                              }
+                            },
+                            "per.enum_index": "3",
+                            "triggerQuantity": "1",
+                            "reportQuantity": "1",
+                            "maxReportCells": "8",
+                            "reportInterval": "1",
+                            "reportAmount": "3"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "measIdToRemoveList": "1",
+                  "measIdToRemoveList_tree": {
+                    "Item 0": {
+                      "MeasId": "2"
+                    }
+                  },
+                  "measIdToAddModList": "7",
+                  "measIdToAddModList_tree": {
+                    "Item 0": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "1",
+                        "measObjectId": "1",
+                        "reportConfigId": "1"
+                      }
+                    },
+                    "Item 1": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "2",
+                        "measObjectId": "1",
+                        "reportConfigId": "5"
+                      }
+                    },
+                    "Item 2": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "3",
+                        "measObjectId": "3",
+                        "reportConfigId": "3"
+                      }
+                    },
+                    "Item 3": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "4",
+                        "measObjectId": "2",
+                        "reportConfigId": "4"
+                      }
+                    },
+                    "Item 4": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "5",
+                        "measObjectId": "2",
+                        "reportConfigId": "6"
+                      }
+                    },
+                    "Item 5": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "6",
+                        "measObjectId": "3",
+                        "reportConfigId": "7"
+                      }
+                    },
+                    "Item 6": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "7",
+                        "measObjectId": "4",
+                        "reportConfigId": "8"
+                      }
+                    }
+                  },
+                  "quantityConfig_element": {
+                    "per.extension_bit": "0",
+                    "per.optional_field_bit": "0",
+                    "quantityConfigEUTRA_element": {
+                      "per.optional_field_bit": "1",
+                      "per.extension_present_bit": "0",
+                      "per.enum_index": "4",
+                      "filterCoefficientRSRP": "4",
+                      "filterCoefficientRSRQ": "4"
+                    }
+                  },
+                  "s_Measure": "97",
+                  "per.choice_index": "0",
+                  "speedStatePars": "0",
+                  "speedStatePars_tree": {
+                    "release_element": ""
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

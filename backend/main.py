@@ -1,12 +1,23 @@
 from fastapi import FastAPI, UploadFile, File
 import shutil
-from backend.cleaningpacket import process_pcap
+from cleaningpacket import process_pcap
 from database.models import createTables
 import os
 
 app = FastAPI()
 
 createTables()
+
+from fastapi.middleware.cors import CORSMiddleware
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],  # or ["http://localhost:3000"]
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 
 @app.post("/upload")
 async def upload_pcap(file: UploadFile = File(...)):

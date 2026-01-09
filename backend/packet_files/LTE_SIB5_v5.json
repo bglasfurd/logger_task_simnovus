@@ -1,0 +1,96 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "141.555037000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "BCCH_DL_SCH_Message_element": {
+    "per.choice_index": "0",
+    "bCCH_DL_SCH_Message.message": "0",
+    "bCCH_DL_SCH_Message.message_tree": {
+      "per.choice_index": "0",
+      "c1": "0",
+      "c1_tree": {
+        "systemInformation_element": {
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "systemInformation_r8_element": {
+              "per.optional_field_bit": "0",
+              "per.sequence_of_length": "1",
+              "sib_TypeAndInfo": "1",
+              "sib_TypeAndInfo_tree": {
+                "Item 0": {
+                  "per.extension_bit": "0",
+                  "per.choice_index": "3",
+                  "sib_TypeAndInfo_item": "3",
+                  "sib_TypeAndInfo_item_tree": {
+                    "sib5_element": {
+                      "per.extension_bit": "0",
+                      "per.sequence_of_length": "3",
+                      "interFreqCarrierFreqList": "3",
+                      "interFreqCarrierFreqList_tree": {
+                        "Item 0": {
+                          "InterFreqCarrierFreqInfo_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "dl_CarrierFreq": "38750",
+                            "q_RxLevMin": "-64",
+                            "p_Max": "23",
+                            "t_ReselectionEUTRA": "1",
+                            "threshX_High": "6",
+                            "threshX_Low": "14",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "5",
+                            "presenceAntennaPort1": "1",
+                            "cellReselectionPriority": "7",
+                            "neighCellConfig": "2",
+                            "q_OffsetFreq": "15"
+                          }
+                        },
+                        "Item 1": {
+                          "InterFreqCarrierFreqInfo_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "dl_CarrierFreq": "38948",
+                            "q_RxLevMin": "-64",
+                            "p_Max": "23",
+                            "t_ReselectionEUTRA": "1",
+                            "threshX_High": "6",
+                            "threshX_Low": "14",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "5",
+                            "presenceAntennaPort1": "1",
+                            "cellReselectionPriority": "7",
+                            "neighCellConfig": "2",
+                            "q_OffsetFreq": "15"
+                          }
+                        },
+                        "Item 2": {
+                          "InterFreqCarrierFreqInfo_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "dl_CarrierFreq": "1451",
+                            "q_RxLevMin": "-64",
+                            "p_Max": "23",
+                            "t_ReselectionEUTRA": "1",
+                            "threshX_High": "12",
+                            "threshX_Low": "14",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "3",
+                            "presenceAntennaPort1": "1",
+                            "cellReselectionPriority": "6",
+                            "neighCellConfig": "1",
+                            "q_OffsetFreq": "15"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

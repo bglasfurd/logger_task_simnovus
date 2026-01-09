@@ -156,36 +156,50 @@ function FileTable() {
       file.information.toLowerCase().includes(query.toLowerCase())
   );
 
-  const handleFileUpload = (e) => {
+  const handleFileUpload = async (e) => {
     const file = e.target.files[0];
     if (!file) return;
 
-    if (file.type !== "application/json") {
-      alert("Please upload a JSON file only");
+    // Allow only PCAP files
+    if (
+      !file.name.endsWith(".pcap") &&
+      !file.name.endsWith(".pcapng")
+    ) {
+      alert("Please upload a PCAP or PCAPNG file");
       return;
     }
 
-    const reader = new FileReader();
+    const formData = new FormData();
+    formData.append("file", file);
 
-    reader.onload = (event) => {
-      try {
-        const parsed = JSON.parse(event.target.result);
+    try {
+      const response = await fetch("http://localhost:8000/upload"
+, {
+        method: "POST",
+        body: formData,
+      });
 
-        const newFile = {
-          name: file.name,
-          time: new Date().toLocaleTimeString(),
-          information: "Uploaded JSON file",
-          jsonFile: JSON.stringify(parsed, null, 2),
-        };
-
-        setFiles((prev) => [newFile, ...prev]);
-      } catch {
-        alert("Invalid JSON file");
+      if (!response.ok) {
+        throw new Error("Upload failed");
       }
-    };
 
-    reader.readAsText(file);
+      const data = await response.json();
+
+      // Convert backend response into table rows
+      const newRows = data.summary.files.map((pkt) => ({
+        name: pkt.filename,
+        time: pkt.time_relative || "—",
+        information: pkt.info || "LTE RRC Packet",
+        jsonFile: pkt.json_content || "Click to view",
+      }));
+
+      setFiles(newRows);
+    } catch (err) {
+      console.error(err);
+      alert("Failed to upload PCAP");
+    }
   };
+
 
   return (
     <Page>
@@ -196,14 +210,15 @@ function FileTable() {
             <p>Search and inspect stored JSON files</p>
           </Header>
 
-         <UploadButton>
-  Upload PCAP
-  <HiddenInput
-    type="file"
-    accept=".pcap,.pcapng"
-    onChange={handleFileUpload}
-  />
-</UploadButton>
+        <UploadButton>
+          Upload PCAP File
+          <HiddenInput
+            type="file"
+            accept=".pcap,.pcapng"
+            onChange={handleFileUpload}
+          />
+        </UploadButton>
+
 
         </HeaderRow>
 
@@ -222,9 +237,9 @@ function FileTable() {
             <Table>
               <thead>
                 <tr>
-                  <th>File Name</th>
-                  <th>Time</th>
                   <th>Information</th>
+                  <th>Time</th>
+                  
                   <th>JSON Preview</th>
                 </tr>
               </thead>
@@ -234,7 +249,7 @@ function FileTable() {
                     <tr key={index}>
                       <td>{file.name}</td>
                       <td>{file.time}</td>
-                      <td>{file.information}</td>
+                      
                       <td>
                         <JsonPreview>{file.jsonFile}</JsonPreview>
                       </td>

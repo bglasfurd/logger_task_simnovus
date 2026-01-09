@@ -1,0 +1,2471 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "52.211794000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "UL_DCCH_Message_element": {
+    "per.choice_index": "0",
+    "uL_DCCH_Message.message": "0",
+    "uL_DCCH_Message.message_tree": {
+      "per.choice_index": "7",
+      "c1": "7",
+      "c1_tree": {
+        "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+        "ueCapabilityInformation_element": {
+          "rrc_TransactionIdentifier": "3",
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "ueCapabilityInformation_r8_element": {
+                "per.optional_field_bit": "0",
+                "per.sequence_of_length": "1",
+                "ue_CapabilityRAT_ContainerList": "1",
+                "ue_CapabilityRAT_ContainerList_tree": {
+                  "Item 0": {
+                    "UE_CapabilityRAT_Container_element": {
+                      "per.extension_present_bit": "0",
+                      "per.enum_index": "5",
+                      "rat_Type": "5",
+                      "per.octet_string_length": "638",
+                      "ueCapabilityRAT_Container": "e9:a0:53:80:57:4f:5a:03:16:40:03:02:40:2c:12:62:c0:03:18:7a:06:09:b2:0c:39:f3:0c:79:42:c0:e0:98:04:06:23:80:e5:07:c1:bd:60:8c:21:a0:81:07:88:04:49:6c:98:aa:09:1c:79:0e:7c:63:9f:30:c7:94:2c:0e:07:0f:02:7f:40:00:00:1f:d0:00:00:0a:83:62:6e:b0:46:10:d0:40:83:a4:02:2c:b6:4c:55:0d:0e:7c:47:1e:81:9f:60:4f:8c:73:e6:18:f2:85:81:c0:e1:e1:38:00:2f:80:0e:00:0b:e0:00:41:03:65:00:00:50:00:00:14:1f:00:b5:82:30:86:82:04:1e:20:11:25:b2:62:a8:24:71:e4:39:f1:8e:7c:c3:1e:50:b0:38:1c:3c:09:fc:00:00:00:7f:00:00:00:0a:0f:80:1a:c1:18:43:41:02:0f:10:08:92:d9:31:54:12:38:f2:1c:f8:c7:3e:61:8f:28:58:1c:0e:1e:04:fe:c0:00:00:3f:b0:00:00:1d:06:c2:8c:0d:60:8c:21:a0:81:07:48:04:59:6c:98:aa:1a:1c:f8:8e:3d:03:3e:c0:9f:18:e7:cc:31:e5:0b:03:81:c3:c2:70:00:5f:00:1c:00:17:c0:00:82:06:ca:00:00:a0:00:00:28:36:13:eb:04:61:0d:04:08:3a:40:22:cb:64:c5:50:d0:e7:c4:71:e8:19:f6:04:f8:c7:3e:61:8f:28:58:1c:0e:1e:13:80:02:f8:00:e0:00:be:00:14:1f:01:f5:82:30:86:82:04:1e:20:11:25:b2:62:a8:24:71:e4:39:f1:8e:7c:c3:1e:50:b0:38:1c:3c:09:fc:00:00:00:7f:00:00:00:0a:0f:80:9a:c1:18:43:41:02:0f:10:08:92:d9:31:54:12:38:f2:1c:f8:c7:3e:61:8f:28:58:1c:0e:1e:04:fe:00:00:00:3f:80:00:00:00:4b:0e:06:c0:e2:68:00:00:00:80:2a:0f:06:c0:03:09:a0:00:10:90:20:12:02:6c:01:b0:4e:01:00:10:2a:1b:01:42:9d:0b:63:9f:0e:14:e8:5b:1c:f8:60:07:02:18:81:e8:1e:00:f8:00:a0:70:30:0e:06:00:a8:0e:00:0c:04:80:08:0c:07:c0:b0:04:00:00:00:02:00:00:04:01:00:00:02:00:80:00:02:00:40:00:01:80:20:00:01:00:10:00:00:a0:08:00:00:60:04:00:00:38:02:00:00:20:01:00:00:12:00:80:00:0a:02:98:19:79:53:58:0b:58:31:58:1b:59:53:59:4b:59:33:58:33:59:43:79:51:40:70:40:00:02:59:49:01:00:00:19:65:24:04:00:00:a5:94:90:10:00:03:96:52:40:40:00:12:59:49:01:00:00:59:65:24:04:00:01:a5:94:90:10:00:07:96:52:40:1f:4a:a2:a8:1c:55:01:8a:a0:d1:54:aa:2a:94:c5:52:68:aa:51:14:0c:21:00:b6:01:00:80:c0:60:30:08:04:02:03:00:80:40:00:00:84:04:00:80:00:10:04:00:42:02:00:40:10:08:03:00:02:54:0c:00:04:08:0e:36:4e:50:86:05",
+                      "ueCapabilityRAT_Container_tree": {
+                        "nr-rrc": "NR Radio Resource Control (RRC) protocol",
+                        "nr-rrc.UE_NR_Capability_element": {
+                          "per.optional_field_bit": "1",
+                          "per.extension_present_bit": "0",
+                          "per.enum_index": "0",
+                          "nr-rrc.accessStratumRelease": "0",
+                          "nr-rrc.pdcp_Parameters_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "nr-rrc.supportedROHC_Profiles_element": {
+                              "nr-rrc.profile0x0000": "1",
+                              "nr-rrc.profile0x0001": "1",
+                              "nr-rrc.profile0x0002": "1",
+                              "nr-rrc.profile0x0003": "0",
+                              "nr-rrc.profile0x0004": "0",
+                              "nr-rrc.profile0x0006": "0",
+                              "nr-rrc.profile0x0101": "0",
+                              "nr-rrc.profile0x0102": "0",
+                              "nr-rrc.profile0x0103": "0",
+                              "nr-rrc.profile0x0104": "0"
+                            },
+                            "per.enum_index": "0",
+                            "nr-rrc.maxNumberROHC_ContextSessions": "5",
+                            "nr-rrc.continueROHC_Context": "0",
+                            "nr-rrc.shortSN": "0"
+                          },
+                          "nr-rrc.rlc_Parameters_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "1",
+                            "per.enum_index": "0",
+                            "nr-rrc.am_WithShortSN": "0",
+                            "nr-rrc.um_WithShortSN": "0",
+                            "nr-rrc.um_WithLongSN": "0"
+                          },
+                          "nr-rrc.mac_Parameters_element": {
+                            "per.optional_field_bit": "1",
+                            "nr-rrc.mac_ParametersXDD_Diff_element": {
+                              "per.extension_bit": "0",
+                              "per.optional_field_bit": "0",
+                              "per.enum_index": "0",
+                              "nr-rrc.logicalChannelSR_DelayTimer": "0",
+                              "nr-rrc.longDRX_Cycle": "0",
+                              "nr-rrc.shortDRX_Cycle": "0",
+                              "nr-rrc.multipleSR_Configurations": "0"
+                            }
+                          },
+                          "nr-rrc.phy_Parameters_element": {
+                            "per.optional_field_bit": "0",
+                            "nr-rrc.phy_ParametersCommon_element": {
+                              "per.extension_bit": "1",
+                              "per.optional_field_bit": "1",
+                              "per.enum_index": "0",
+                              "nr-rrc.dynamicHARQ_ACK_Codebook": "0",
+                              "nr-rrc.semiStaticHARQ_ACK_Codebook": "0",
+                              "nr-rrc.ra_Type0_PUSCH": "0",
+                              "nr-rrc.dynamicSwitchRA_Type0_1_PUSCH": "0",
+                              "nr-rrc.pdsch_MappingTypeA": "0",
+                              "nr-rrc.interSlotFreqHopping_PUSCH": "0",
+                              "nr-rrc.rateMatchingResrcSetSemi_Static": "0",
+                              "nr-rrc.rateMatchingResrcSetDynamic": "0",
+                              "per.small_number_bit": "0",
+                              "per.num_sequence_extensions": "2",
+                              "per.extension_present_bit": "0",
+                              "per.open_type_length": "1",
+                              "nr-rrc.rateMatchingCtrlResrcSetDynamic": "0",
+                              "nr-rrc.maxLayersMIMO_Indication": "0"
+                            },
+                            "nr-rrc.phy_ParametersFRX_Diff_element": {
+                              "per.extension_bit": "1",
+                              "per.optional_field_bit": "0",
+                              "nr-rrc.twoFL_DMRS": "c0",
+                              "per.enum_index": "0",
+                              "nr-rrc.supportedDMRS_TypeDL": "1",
+                              "nr-rrc.supportedDMRS_TypeUL": "1",
+                              "nr-rrc.onePortsPTRS": "40",
+                              "nr-rrc.pucch_F2_WithFH": "0",
+                              "nr-rrc.pucch_F3_WithFH": "0",
+                              "nr-rrc.tpc_SRS_RNTI": "0",
+                              "nr-rrc.absoluteTPC_Command": "0",
+                              "nr-rrc.pucch_F3_4_HalfPi_BPSK": "0",
+                              "nr-rrc.almostContiguousCP_OFDM_UL": "0",
+                              "per.small_number_bit": "0",
+                              "per.num_sequence_extensions": "1",
+                              "per.extension_present_bit": "0",
+                              "per.open_type_length": "9",
+                              "nr-rrc.csi_RS_IM_ReceptionForFeedback_element": {
+                                "nr-rrc.maxConfigNumberNZP_CSI_RS_PerCC": "8",
+                                "nr-rrc.maxConfigNumberPortsAcrossNZP_CSI_RS_PerCC": "64",
+                                "per.enum_index": "3",
+                                "nr-rrc.maxConfigNumberCSI_IM_PerCC": "3",
+                                "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_PerCC": "4",
+                                "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_PerCC": "32"
+                              },
+                              "nr-rrc.csi_ReportFramework_element": {
+                                "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForCSI_Report": "2",
+                                "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForCSI_Report": "2",
+                                "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForCSI_Report": "0",
+                                "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForBeamReport": "2",
+                                "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForBeamReport": "2",
+                                "per.enum_index": "4",
+                                "nr-rrc.maxNumberAperiodicCSI_triggeringStatePerCC": "4",
+                                "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForBeamReport": "0",
+                                "nr-rrc.simultaneousCSI_ReportsPerCC": "4"
+                              },
+                              "nr-rrc.mux_SR_HARQ_ACK_CSI_PUCCH_OncePerSlot_element": {
+                                "per.optional_field_bit": "0",
+                                "per.enum_index": "0",
+                                "nr-rrc.sameSymbol": "0"
+                              },
+                              "nr-rrc.dl_SchedulingOffset_PDSCH_TypeA": "0",
+                              "nr-rrc.oneFL_DMRS_TwoAdditionalDMRS_UL": "0",
+                              "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_UL": "0"
+                            },
+                            "nr-rrc.phy_ParametersFR1_element": {
+                              "per.extension_bit": "1",
+                              "per.optional_field_bit": "1",
+                              "per.enum_index": "1",
+                              "nr-rrc.pdsch_256QAM_FR1": "0",
+                              "nr-rrc.pdsch_RE_MappingFR1_PerSymbol": "0",
+                              "per.small_number_bit": "0",
+                              "per.num_sequence_extensions": "0",
+                              "per.extension_present_bit": "1",
+                              "per.open_type_length": "1",
+                              "nr-rrc.pdsch_RE_MappingFR1_PerSlot": "1"
+                            }
+                          },
+                          "nr-rrc.rf_Parameters_element": {
+                            "per.extension_bit": "1",
+                            "per.optional_field_bit": "1",
+                            "per.sequence_of_length": "2",
+                            "nr-rrc.supportedBandListNR": "8",
+                            "nr-rrc.supportedBandListNR_tree": {
+                              "Item 0": {
+                                "nr-rrc.BandNR_element": {
+                                  "per.extension_bit": "0",
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.bandNR": "28",
+                                  "nr-rrc.mimo_ParametersPerBand_element": {
+                                    "per.extension_bit": "1",
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.tci_StatePDSCH_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "0",
+                                      "nr-rrc.maxNumberConfiguredTCI_StatesPerCC": "2",
+                                      "nr-rrc.maxNumberActiveTCI_PerBWP": "0"
+                                    },
+                                    "per.enum_index": "2",
+                                    "nr-rrc.pusch_TransCoherence": "0",
+                                    "nr-rrc.periodicBeamReport": "0",
+                                    "nr-rrc.aperiodicBeamReport": "0",
+                                    "nr-rrc.maxNumberNonGroupBeamReporting": "2",
+                                    "nr-rrc.maxNumberSSB_BFD": "2",
+                                    "nr-rrc.maxNumberCSI_RS_SSB_CBD": "8",
+                                    "nr-rrc.beamReportTiming_element": {
+                                      "per.optional_field_bit": "0",
+                                      "per.enum_index": "2",
+                                      "nr-rrc.mIMO_ParametersPerBand.beamReportTiming.scs_15kHz": "2"
+                                    },
+                                    "per.small_number_bit": "0",
+                                    "per.num_sequence_extensions": "0",
+                                    "per.extension_present_bit": "1",
+                                    "per.open_type_length": "18",
+                                    "nr-rrc.beamManagementSSB_CSI_RS_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "5",
+                                      "nr-rrc.maxNumberSSB_CSI_RS_ResourceOneTx": "1",
+                                      "nr-rrc.maxNumberCSI_RS_Resource": "4",
+                                      "nr-rrc.maxNumberCSI_RS_ResourceTwoTx": "2",
+                                      "nr-rrc.supportedCSI_RS_Density": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_RS_Resource": "5"
+                                    },
+                                    "nr-rrc.codebookParameters_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.type1_element": {
+                                        "per.optional_field_bit": "0",
+                                        "nr-rrc.singlePanel_element": {
+                                          "per.sequence_of_length": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList_tree": {
+                                            "Item 0": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "1",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "1",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "32"
+                                              }
+                                            },
+                                            "Item 1": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "2",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "2",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            }
+                                          },
+                                          "per.enum_index": "0",
+                                          "nr-rrc.modes": "0",
+                                          "nr-rrc.maxNumberCSI_RS_PerResourceSet": "4"
+                                        }
+                                      }
+                                    },
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedback_element": {
+                                      "nr-rrc.maxConfigNumberNZP_CSI_RS_PerCC": "8",
+                                      "nr-rrc.maxConfigNumberPortsAcrossNZP_CSI_RS_PerCC": "64",
+                                      "per.enum_index": "3",
+                                      "nr-rrc.maxConfigNumberCSI_IM_PerCC": "3",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_PerCC": "4",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_PerCC": "32"
+                                    },
+                                    "nr-rrc.csi_ReportFramework_element": {
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForCSI_Report": "0",
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForBeamReport": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForBeamReport": "2",
+                                      "per.enum_index": "4",
+                                      "nr-rrc.maxNumberAperiodicCSI_triggeringStatePerCC": "4",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForBeamReport": "0",
+                                      "nr-rrc.simultaneousCSI_ReportsPerCC": "4"
+                                    },
+                                    "nr-rrc.csi_RS_ForTracking_element": {
+                                      "nr-rrc.maxBurstLength": "2",
+                                      "nr-rrc.maxSimultaneousResourceSetsPerCC": "1",
+                                      "nr-rrc.maxConfiguredResourceSetsPerCC": "8",
+                                      "nr-rrc.maxConfiguredResourceSetsAllCC": "16"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.multipleTCI": "0",
+                                  "nr-rrc.pusch_256QAM": "0",
+                                  "nr-rrc.ue_PowerClass": "2",
+                                  "nr-rrc.rateMatchingLTE_CRS": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.channelBWs_DL": "0",
+                                  "nr-rrc.channelBWs_DL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_15kHz": "f4:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL": "0",
+                                  "nr-rrc.channelBWs_UL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_15kHz": "f4:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  }
+                                }
+                              },
+                              "Item 1": {
+                                "nr-rrc.BandNR_element": {
+                                  "per.extension_bit": "1",
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.bandNR": "78",
+                                  "nr-rrc.mimo_ParametersPerBand_element": {
+                                    "per.extension_bit": "1",
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.tci_StatePDSCH_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "0",
+                                      "nr-rrc.maxNumberConfiguredTCI_StatesPerCC": "2",
+                                      "nr-rrc.maxNumberActiveTCI_PerBWP": "0"
+                                    },
+                                    "per.enum_index": "2",
+                                    "nr-rrc.pusch_TransCoherence": "0",
+                                    "nr-rrc.periodicBeamReport": "0",
+                                    "nr-rrc.aperiodicBeamReport": "0",
+                                    "nr-rrc.maxNumberNonGroupBeamReporting": "2",
+                                    "nr-rrc.maxNumberSSB_BFD": "2",
+                                    "nr-rrc.maxNumberCSI_RS_SSB_CBD": "8",
+                                    "nr-rrc.beamReportTiming_element": {
+                                      "per.optional_field_bit": "0",
+                                      "per.enum_index": "2",
+                                      "nr-rrc.scs_30kHz": "2"
+                                    },
+                                    "per.small_number_bit": "0",
+                                    "per.num_sequence_extensions": "0",
+                                    "per.extension_present_bit": "1",
+                                    "per.open_type_length": "22",
+                                    "nr-rrc.beamManagementSSB_CSI_RS_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "5",
+                                      "nr-rrc.maxNumberSSB_CSI_RS_ResourceOneTx": "1",
+                                      "nr-rrc.maxNumberCSI_RS_Resource": "4",
+                                      "nr-rrc.maxNumberCSI_RS_ResourceTwoTx": "2",
+                                      "nr-rrc.supportedCSI_RS_Density": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_RS_Resource": "5"
+                                    },
+                                    "nr-rrc.codebookParameters_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.type1_element": {
+                                        "per.optional_field_bit": "0",
+                                        "nr-rrc.singlePanel_element": {
+                                          "per.sequence_of_length": "4",
+                                          "nr-rrc.supportedCSI_RS_ResourceList": "4",
+                                          "nr-rrc.supportedCSI_RS_ResourceList_tree": {
+                                            "Item 0": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "2",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "2",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            },
+                                            "Item 1": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "1",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "1",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "32"
+                                              }
+                                            },
+                                            "Item 2": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "4",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "4",
+                                                "nr-rrc.maxNumberResourcesPerBand": "4",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            },
+                                            "Item 3": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "6",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "6",
+                                                "nr-rrc.maxNumberResourcesPerBand": "2",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            }
+                                          },
+                                          "per.enum_index": "0",
+                                          "nr-rrc.modes": "0",
+                                          "nr-rrc.maxNumberCSI_RS_PerResourceSet": "4"
+                                        }
+                                      }
+                                    },
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedback_element": {
+                                      "nr-rrc.maxConfigNumberNZP_CSI_RS_PerCC": "8",
+                                      "nr-rrc.maxConfigNumberPortsAcrossNZP_CSI_RS_PerCC": "64",
+                                      "per.enum_index": "3",
+                                      "nr-rrc.maxConfigNumberCSI_IM_PerCC": "3",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_PerCC": "4",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_PerCC": "32"
+                                    },
+                                    "nr-rrc.csi_ReportFramework_element": {
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForCSI_Report": "0",
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForBeamReport": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForBeamReport": "2",
+                                      "per.enum_index": "4",
+                                      "nr-rrc.maxNumberAperiodicCSI_triggeringStatePerCC": "4",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForBeamReport": "0",
+                                      "nr-rrc.simultaneousCSI_ReportsPerCC": "4"
+                                    },
+                                    "nr-rrc.csi_RS_ForTracking_element": {
+                                      "nr-rrc.maxBurstLength": "2",
+                                      "nr-rrc.maxSimultaneousResourceSetsPerCC": "1",
+                                      "nr-rrc.maxConfiguredResourceSetsPerCC": "8",
+                                      "nr-rrc.maxConfiguredResourceSetsAllCC": "16"
+                                    }
+                                  },
+                                  "per.enum_index": "2",
+                                  "nr-rrc.multipleTCI": "0",
+                                  "nr-rrc.pusch_256QAM": "0",
+                                  "nr-rrc.ue_PowerClass": "2",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.channelBWs_DL": "0",
+                                  "nr-rrc.channelBWs_DL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_15kHz": "00:00",
+                                      "nr-rrc.scs_30kHz": "17:c0",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL": "0",
+                                  "nr-rrc.channelBWs_UL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_15kHz": "00:00",
+                                      "nr-rrc.scs_30kHz": "17:c0",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "per.small_number_bit": "0",
+                                  "per.num_sequence_extensions": "4",
+                                  "per.extension_present_bit": "0",
+                                  "per.open_type_length": "6",
+                                  "nr-rrc.channelBWs_DL_v1590": "0",
+                                  "nr-rrc.channelBWs_DL_v1590_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.scs_30kHz": "80:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL_v1590": "0",
+                                  "nr-rrc.channelBWs_UL_v1590_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.scs_30kHz": "80:00"
+                                    }
+                                  }
+                                }
+                              },
+                              "Item 2": {
+                                "nr-rrc.BandNR_element": {
+                                  "per.extension_bit": "0",
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.bandNR": "3",
+                                  "nr-rrc.mimo_ParametersPerBand_element": {
+                                    "per.extension_bit": "1",
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.tci_StatePDSCH_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "0",
+                                      "nr-rrc.maxNumberConfiguredTCI_StatesPerCC": "2",
+                                      "nr-rrc.maxNumberActiveTCI_PerBWP": "0"
+                                    },
+                                    "per.enum_index": "2",
+                                    "nr-rrc.pusch_TransCoherence": "0",
+                                    "nr-rrc.periodicBeamReport": "0",
+                                    "nr-rrc.aperiodicBeamReport": "0",
+                                    "nr-rrc.maxNumberNonGroupBeamReporting": "2",
+                                    "nr-rrc.maxNumberSSB_BFD": "2",
+                                    "nr-rrc.maxNumberCSI_RS_SSB_CBD": "8",
+                                    "nr-rrc.beamReportTiming_element": {
+                                      "per.optional_field_bit": "0",
+                                      "per.enum_index": "2",
+                                      "nr-rrc.mIMO_ParametersPerBand.beamReportTiming.scs_15kHz": "2"
+                                    },
+                                    "per.small_number_bit": "0",
+                                    "per.num_sequence_extensions": "0",
+                                    "per.extension_present_bit": "1",
+                                    "per.open_type_length": "18",
+                                    "nr-rrc.beamManagementSSB_CSI_RS_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "5",
+                                      "nr-rrc.maxNumberSSB_CSI_RS_ResourceOneTx": "1",
+                                      "nr-rrc.maxNumberCSI_RS_Resource": "4",
+                                      "nr-rrc.maxNumberCSI_RS_ResourceTwoTx": "2",
+                                      "nr-rrc.supportedCSI_RS_Density": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_RS_Resource": "5"
+                                    },
+                                    "nr-rrc.codebookParameters_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.type1_element": {
+                                        "per.optional_field_bit": "0",
+                                        "nr-rrc.singlePanel_element": {
+                                          "per.sequence_of_length": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList_tree": {
+                                            "Item 0": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "1",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "1",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "32"
+                                              }
+                                            },
+                                            "Item 1": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "2",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "2",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            }
+                                          },
+                                          "per.enum_index": "0",
+                                          "nr-rrc.modes": "0",
+                                          "nr-rrc.maxNumberCSI_RS_PerResourceSet": "4"
+                                        }
+                                      }
+                                    },
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedback_element": {
+                                      "nr-rrc.maxConfigNumberNZP_CSI_RS_PerCC": "8",
+                                      "nr-rrc.maxConfigNumberPortsAcrossNZP_CSI_RS_PerCC": "64",
+                                      "per.enum_index": "3",
+                                      "nr-rrc.maxConfigNumberCSI_IM_PerCC": "3",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_PerCC": "4",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_PerCC": "32"
+                                    },
+                                    "nr-rrc.csi_ReportFramework_element": {
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForCSI_Report": "0",
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForBeamReport": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForBeamReport": "2",
+                                      "per.enum_index": "4",
+                                      "nr-rrc.maxNumberAperiodicCSI_triggeringStatePerCC": "4",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForBeamReport": "0",
+                                      "nr-rrc.simultaneousCSI_ReportsPerCC": "4"
+                                    },
+                                    "nr-rrc.csi_RS_ForTracking_element": {
+                                      "nr-rrc.maxBurstLength": "2",
+                                      "nr-rrc.maxSimultaneousResourceSetsPerCC": "1",
+                                      "nr-rrc.maxConfiguredResourceSetsPerCC": "8",
+                                      "nr-rrc.maxConfiguredResourceSetsAllCC": "16"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.multipleTCI": "0",
+                                  "nr-rrc.pusch_256QAM": "0",
+                                  "nr-rrc.ue_PowerClass": "2",
+                                  "nr-rrc.rateMatchingLTE_CRS": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.channelBWs_DL": "0",
+                                  "nr-rrc.channelBWs_DL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_15kHz": "f0:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL": "0",
+                                  "nr-rrc.channelBWs_UL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_15kHz": "f0:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  }
+                                }
+                              },
+                              "Item 3": {
+                                "nr-rrc.BandNR_element": {
+                                  "per.extension_bit": "0",
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.bandNR": "1",
+                                  "nr-rrc.mimo_ParametersPerBand_element": {
+                                    "per.extension_bit": "1",
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.tci_StatePDSCH_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "0",
+                                      "nr-rrc.maxNumberConfiguredTCI_StatesPerCC": "2",
+                                      "nr-rrc.maxNumberActiveTCI_PerBWP": "0"
+                                    },
+                                    "per.enum_index": "2",
+                                    "nr-rrc.pusch_TransCoherence": "0",
+                                    "nr-rrc.periodicBeamReport": "0",
+                                    "nr-rrc.aperiodicBeamReport": "0",
+                                    "nr-rrc.maxNumberNonGroupBeamReporting": "2",
+                                    "nr-rrc.maxNumberSSB_BFD": "2",
+                                    "nr-rrc.maxNumberCSI_RS_SSB_CBD": "8",
+                                    "nr-rrc.beamReportTiming_element": {
+                                      "per.optional_field_bit": "0",
+                                      "per.enum_index": "2",
+                                      "nr-rrc.mIMO_ParametersPerBand.beamReportTiming.scs_15kHz": "2"
+                                    },
+                                    "per.small_number_bit": "0",
+                                    "per.num_sequence_extensions": "0",
+                                    "per.extension_present_bit": "1",
+                                    "per.open_type_length": "18",
+                                    "nr-rrc.beamManagementSSB_CSI_RS_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "5",
+                                      "nr-rrc.maxNumberSSB_CSI_RS_ResourceOneTx": "1",
+                                      "nr-rrc.maxNumberCSI_RS_Resource": "4",
+                                      "nr-rrc.maxNumberCSI_RS_ResourceTwoTx": "2",
+                                      "nr-rrc.supportedCSI_RS_Density": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_RS_Resource": "5"
+                                    },
+                                    "nr-rrc.codebookParameters_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.type1_element": {
+                                        "per.optional_field_bit": "0",
+                                        "nr-rrc.singlePanel_element": {
+                                          "per.sequence_of_length": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList_tree": {
+                                            "Item 0": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "1",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "1",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "32"
+                                              }
+                                            },
+                                            "Item 1": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "2",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "2",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            }
+                                          },
+                                          "per.enum_index": "0",
+                                          "nr-rrc.modes": "0",
+                                          "nr-rrc.maxNumberCSI_RS_PerResourceSet": "4"
+                                        }
+                                      }
+                                    },
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedback_element": {
+                                      "nr-rrc.maxConfigNumberNZP_CSI_RS_PerCC": "8",
+                                      "nr-rrc.maxConfigNumberPortsAcrossNZP_CSI_RS_PerCC": "64",
+                                      "per.enum_index": "3",
+                                      "nr-rrc.maxConfigNumberCSI_IM_PerCC": "3",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_PerCC": "4",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_PerCC": "32"
+                                    },
+                                    "nr-rrc.csi_ReportFramework_element": {
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForCSI_Report": "0",
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForBeamReport": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForBeamReport": "2",
+                                      "per.enum_index": "4",
+                                      "nr-rrc.maxNumberAperiodicCSI_triggeringStatePerCC": "4",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForBeamReport": "0",
+                                      "nr-rrc.simultaneousCSI_ReportsPerCC": "4"
+                                    },
+                                    "nr-rrc.csi_RS_ForTracking_element": {
+                                      "nr-rrc.maxBurstLength": "2",
+                                      "nr-rrc.maxSimultaneousResourceSetsPerCC": "1",
+                                      "nr-rrc.maxConfiguredResourceSetsPerCC": "8",
+                                      "nr-rrc.maxConfiguredResourceSetsAllCC": "16"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.multipleTCI": "0",
+                                  "nr-rrc.pusch_256QAM": "0",
+                                  "nr-rrc.ue_PowerClass": "2",
+                                  "nr-rrc.rateMatchingLTE_CRS": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.channelBWs_DL": "0",
+                                  "nr-rrc.channelBWs_DL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_15kHz": "f6:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL": "0",
+                                  "nr-rrc.channelBWs_UL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_15kHz": "f6:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  }
+                                }
+                              },
+                              "Item 4": {
+                                "nr-rrc.BandNR_element": {
+                                  "per.extension_bit": "1",
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.bandNR": "41",
+                                  "nr-rrc.modifiedMPR_Behaviour": "c0",
+                                  "nr-rrc.mimo_ParametersPerBand_element": {
+                                    "per.extension_bit": "1",
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.tci_StatePDSCH_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "0",
+                                      "nr-rrc.maxNumberConfiguredTCI_StatesPerCC": "2",
+                                      "nr-rrc.maxNumberActiveTCI_PerBWP": "0"
+                                    },
+                                    "per.enum_index": "2",
+                                    "nr-rrc.pusch_TransCoherence": "0",
+                                    "nr-rrc.periodicBeamReport": "0",
+                                    "nr-rrc.aperiodicBeamReport": "0",
+                                    "nr-rrc.maxNumberNonGroupBeamReporting": "2",
+                                    "nr-rrc.maxNumberSSB_BFD": "2",
+                                    "nr-rrc.maxNumberCSI_RS_SSB_CBD": "8",
+                                    "nr-rrc.beamReportTiming_element": {
+                                      "per.optional_field_bit": "0",
+                                      "per.enum_index": "2",
+                                      "nr-rrc.scs_30kHz": "2"
+                                    },
+                                    "per.small_number_bit": "0",
+                                    "per.num_sequence_extensions": "0",
+                                    "per.extension_present_bit": "1",
+                                    "per.open_type_length": "22",
+                                    "nr-rrc.beamManagementSSB_CSI_RS_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "5",
+                                      "nr-rrc.maxNumberSSB_CSI_RS_ResourceOneTx": "1",
+                                      "nr-rrc.maxNumberCSI_RS_Resource": "4",
+                                      "nr-rrc.maxNumberCSI_RS_ResourceTwoTx": "2",
+                                      "nr-rrc.supportedCSI_RS_Density": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_RS_Resource": "5"
+                                    },
+                                    "nr-rrc.codebookParameters_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.type1_element": {
+                                        "per.optional_field_bit": "0",
+                                        "nr-rrc.singlePanel_element": {
+                                          "per.sequence_of_length": "4",
+                                          "nr-rrc.supportedCSI_RS_ResourceList": "4",
+                                          "nr-rrc.supportedCSI_RS_ResourceList_tree": {
+                                            "Item 0": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "2",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "2",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            },
+                                            "Item 1": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "1",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "1",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "32"
+                                              }
+                                            },
+                                            "Item 2": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "4",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "4",
+                                                "nr-rrc.maxNumberResourcesPerBand": "4",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            },
+                                            "Item 3": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "6",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "6",
+                                                "nr-rrc.maxNumberResourcesPerBand": "2",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            }
+                                          },
+                                          "per.enum_index": "0",
+                                          "nr-rrc.modes": "0",
+                                          "nr-rrc.maxNumberCSI_RS_PerResourceSet": "4"
+                                        }
+                                      }
+                                    },
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedback_element": {
+                                      "nr-rrc.maxConfigNumberNZP_CSI_RS_PerCC": "8",
+                                      "nr-rrc.maxConfigNumberPortsAcrossNZP_CSI_RS_PerCC": "64",
+                                      "per.enum_index": "3",
+                                      "nr-rrc.maxConfigNumberCSI_IM_PerCC": "3",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_PerCC": "4",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_PerCC": "32"
+                                    },
+                                    "nr-rrc.csi_ReportFramework_element": {
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForCSI_Report": "0",
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForBeamReport": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForBeamReport": "2",
+                                      "per.enum_index": "4",
+                                      "nr-rrc.maxNumberAperiodicCSI_triggeringStatePerCC": "4",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForBeamReport": "0",
+                                      "nr-rrc.simultaneousCSI_ReportsPerCC": "4"
+                                    },
+                                    "nr-rrc.csi_RS_ForTracking_element": {
+                                      "nr-rrc.maxBurstLength": "2",
+                                      "nr-rrc.maxSimultaneousResourceSetsPerCC": "1",
+                                      "nr-rrc.maxConfiguredResourceSetsPerCC": "8",
+                                      "nr-rrc.maxConfiguredResourceSetsAllCC": "16"
+                                    }
+                                  },
+                                  "per.enum_index": "2",
+                                  "nr-rrc.multipleTCI": "0",
+                                  "nr-rrc.pusch_256QAM": "0",
+                                  "nr-rrc.ue_PowerClass": "2",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.channelBWs_DL": "0",
+                                  "nr-rrc.channelBWs_DL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_15kHz": "00:00",
+                                      "nr-rrc.scs_30kHz": "17:c0",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL": "0",
+                                  "nr-rrc.channelBWs_UL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_15kHz": "00:00",
+                                      "nr-rrc.scs_30kHz": "17:c0",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "per.small_number_bit": "0",
+                                  "per.num_sequence_extensions": "4",
+                                  "per.extension_present_bit": "0",
+                                  "per.open_type_length": "6",
+                                  "nr-rrc.channelBWs_DL_v1590": "0",
+                                  "nr-rrc.channelBWs_DL_v1590_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.scs_30kHz": "80:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL_v1590": "0",
+                                  "nr-rrc.channelBWs_UL_v1590_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.scs_30kHz": "80:00"
+                                    }
+                                  }
+                                }
+                              },
+                              "Item 5": {
+                                "nr-rrc.BandNR_element": {
+                                  "per.extension_bit": "0",
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.bandNR": "40",
+                                  "nr-rrc.mimo_ParametersPerBand_element": {
+                                    "per.extension_bit": "1",
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.tci_StatePDSCH_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "0",
+                                      "nr-rrc.maxNumberConfiguredTCI_StatesPerCC": "2",
+                                      "nr-rrc.maxNumberActiveTCI_PerBWP": "0"
+                                    },
+                                    "per.enum_index": "2",
+                                    "nr-rrc.pusch_TransCoherence": "0",
+                                    "nr-rrc.periodicBeamReport": "0",
+                                    "nr-rrc.aperiodicBeamReport": "0",
+                                    "nr-rrc.maxNumberNonGroupBeamReporting": "2",
+                                    "nr-rrc.maxNumberSSB_BFD": "2",
+                                    "nr-rrc.maxNumberCSI_RS_SSB_CBD": "8",
+                                    "nr-rrc.beamReportTiming_element": {
+                                      "per.optional_field_bit": "0",
+                                      "per.enum_index": "2",
+                                      "nr-rrc.scs_30kHz": "2"
+                                    },
+                                    "per.small_number_bit": "0",
+                                    "per.num_sequence_extensions": "0",
+                                    "per.extension_present_bit": "1",
+                                    "per.open_type_length": "22",
+                                    "nr-rrc.beamManagementSSB_CSI_RS_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "5",
+                                      "nr-rrc.maxNumberSSB_CSI_RS_ResourceOneTx": "1",
+                                      "nr-rrc.maxNumberCSI_RS_Resource": "4",
+                                      "nr-rrc.maxNumberCSI_RS_ResourceTwoTx": "2",
+                                      "nr-rrc.supportedCSI_RS_Density": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_RS_Resource": "5"
+                                    },
+                                    "nr-rrc.codebookParameters_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.type1_element": {
+                                        "per.optional_field_bit": "0",
+                                        "nr-rrc.singlePanel_element": {
+                                          "per.sequence_of_length": "4",
+                                          "nr-rrc.supportedCSI_RS_ResourceList": "4",
+                                          "nr-rrc.supportedCSI_RS_ResourceList_tree": {
+                                            "Item 0": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "2",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "2",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            },
+                                            "Item 1": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "1",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "1",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "32"
+                                              }
+                                            },
+                                            "Item 2": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "4",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "4",
+                                                "nr-rrc.maxNumberResourcesPerBand": "4",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            },
+                                            "Item 3": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "6",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "6",
+                                                "nr-rrc.maxNumberResourcesPerBand": "2",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            }
+                                          },
+                                          "per.enum_index": "0",
+                                          "nr-rrc.modes": "0",
+                                          "nr-rrc.maxNumberCSI_RS_PerResourceSet": "4"
+                                        }
+                                      }
+                                    },
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedback_element": {
+                                      "nr-rrc.maxConfigNumberNZP_CSI_RS_PerCC": "8",
+                                      "nr-rrc.maxConfigNumberPortsAcrossNZP_CSI_RS_PerCC": "64",
+                                      "per.enum_index": "3",
+                                      "nr-rrc.maxConfigNumberCSI_IM_PerCC": "3",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_PerCC": "4",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_PerCC": "32"
+                                    },
+                                    "nr-rrc.csi_ReportFramework_element": {
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForCSI_Report": "0",
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForBeamReport": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForBeamReport": "2",
+                                      "per.enum_index": "4",
+                                      "nr-rrc.maxNumberAperiodicCSI_triggeringStatePerCC": "4",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForBeamReport": "0",
+                                      "nr-rrc.simultaneousCSI_ReportsPerCC": "4"
+                                    },
+                                    "nr-rrc.csi_RS_ForTracking_element": {
+                                      "nr-rrc.maxBurstLength": "2",
+                                      "nr-rrc.maxSimultaneousResourceSetsPerCC": "1",
+                                      "nr-rrc.maxConfiguredResourceSetsPerCC": "8",
+                                      "nr-rrc.maxConfiguredResourceSetsAllCC": "16"
+                                    }
+                                  },
+                                  "per.enum_index": "2",
+                                  "nr-rrc.multipleTCI": "0",
+                                  "nr-rrc.pusch_256QAM": "0",
+                                  "nr-rrc.ue_PowerClass": "2",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.channelBWs_DL": "0",
+                                  "nr-rrc.channelBWs_DL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_15kHz": "00:00",
+                                      "nr-rrc.scs_30kHz": "17:c0",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL": "0",
+                                  "nr-rrc.channelBWs_UL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_15kHz": "00:00",
+                                      "nr-rrc.scs_30kHz": "17:c0",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  }
+                                }
+                              },
+                              "Item 6": {
+                                "nr-rrc.BandNR_element": {
+                                  "per.extension_bit": "0",
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.bandNR": "8",
+                                  "nr-rrc.mimo_ParametersPerBand_element": {
+                                    "per.extension_bit": "1",
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.tci_StatePDSCH_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "0",
+                                      "nr-rrc.maxNumberConfiguredTCI_StatesPerCC": "2",
+                                      "nr-rrc.maxNumberActiveTCI_PerBWP": "0"
+                                    },
+                                    "per.enum_index": "2",
+                                    "nr-rrc.pusch_TransCoherence": "0",
+                                    "nr-rrc.periodicBeamReport": "0",
+                                    "nr-rrc.aperiodicBeamReport": "0",
+                                    "nr-rrc.maxNumberNonGroupBeamReporting": "2",
+                                    "nr-rrc.maxNumberSSB_BFD": "2",
+                                    "nr-rrc.maxNumberCSI_RS_SSB_CBD": "8",
+                                    "nr-rrc.beamReportTiming_element": {
+                                      "per.optional_field_bit": "0",
+                                      "per.enum_index": "2",
+                                      "nr-rrc.mIMO_ParametersPerBand.beamReportTiming.scs_15kHz": "2"
+                                    },
+                                    "per.small_number_bit": "0",
+                                    "per.num_sequence_extensions": "0",
+                                    "per.extension_present_bit": "1",
+                                    "per.open_type_length": "18",
+                                    "nr-rrc.beamManagementSSB_CSI_RS_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "5",
+                                      "nr-rrc.maxNumberSSB_CSI_RS_ResourceOneTx": "1",
+                                      "nr-rrc.maxNumberCSI_RS_Resource": "4",
+                                      "nr-rrc.maxNumberCSI_RS_ResourceTwoTx": "2",
+                                      "nr-rrc.supportedCSI_RS_Density": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_RS_Resource": "5"
+                                    },
+                                    "nr-rrc.codebookParameters_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.type1_element": {
+                                        "per.optional_field_bit": "0",
+                                        "nr-rrc.singlePanel_element": {
+                                          "per.sequence_of_length": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList_tree": {
+                                            "Item 0": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "1",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "1",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "32"
+                                              }
+                                            },
+                                            "Item 1": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "2",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "2",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            }
+                                          },
+                                          "per.enum_index": "0",
+                                          "nr-rrc.modes": "0",
+                                          "nr-rrc.maxNumberCSI_RS_PerResourceSet": "4"
+                                        }
+                                      }
+                                    },
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedback_element": {
+                                      "nr-rrc.maxConfigNumberNZP_CSI_RS_PerCC": "8",
+                                      "nr-rrc.maxConfigNumberPortsAcrossNZP_CSI_RS_PerCC": "64",
+                                      "per.enum_index": "3",
+                                      "nr-rrc.maxConfigNumberCSI_IM_PerCC": "3",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_PerCC": "4",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_PerCC": "32"
+                                    },
+                                    "nr-rrc.csi_ReportFramework_element": {
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForCSI_Report": "0",
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForBeamReport": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForBeamReport": "2",
+                                      "per.enum_index": "4",
+                                      "nr-rrc.maxNumberAperiodicCSI_triggeringStatePerCC": "4",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForBeamReport": "0",
+                                      "nr-rrc.simultaneousCSI_ReportsPerCC": "4"
+                                    },
+                                    "nr-rrc.csi_RS_ForTracking_element": {
+                                      "nr-rrc.maxBurstLength": "2",
+                                      "nr-rrc.maxSimultaneousResourceSetsPerCC": "1",
+                                      "nr-rrc.maxConfiguredResourceSetsPerCC": "8",
+                                      "nr-rrc.maxConfiguredResourceSetsAllCC": "16"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.multipleTCI": "0",
+                                  "nr-rrc.pusch_256QAM": "0",
+                                  "nr-rrc.ue_PowerClass": "2",
+                                  "nr-rrc.rateMatchingLTE_CRS": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.channelBWs_DL": "0",
+                                  "nr-rrc.channelBWs_DL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_15kHz": "f0:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL": "0",
+                                  "nr-rrc.channelBWs_UL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_15kHz": "f0:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  }
+                                }
+                              },
+                              "Item 7": {
+                                "nr-rrc.BandNR_element": {
+                                  "per.extension_bit": "0",
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.bandNR": "5",
+                                  "nr-rrc.mimo_ParametersPerBand_element": {
+                                    "per.extension_bit": "1",
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.tci_StatePDSCH_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "0",
+                                      "nr-rrc.maxNumberConfiguredTCI_StatesPerCC": "2",
+                                      "nr-rrc.maxNumberActiveTCI_PerBWP": "0"
+                                    },
+                                    "per.enum_index": "2",
+                                    "nr-rrc.pusch_TransCoherence": "0",
+                                    "nr-rrc.periodicBeamReport": "0",
+                                    "nr-rrc.aperiodicBeamReport": "0",
+                                    "nr-rrc.maxNumberNonGroupBeamReporting": "2",
+                                    "nr-rrc.maxNumberSSB_BFD": "2",
+                                    "nr-rrc.maxNumberCSI_RS_SSB_CBD": "8",
+                                    "nr-rrc.beamReportTiming_element": {
+                                      "per.optional_field_bit": "0",
+                                      "per.enum_index": "2",
+                                      "nr-rrc.mIMO_ParametersPerBand.beamReportTiming.scs_15kHz": "2"
+                                    },
+                                    "per.small_number_bit": "0",
+                                    "per.num_sequence_extensions": "0",
+                                    "per.extension_present_bit": "1",
+                                    "per.open_type_length": "18",
+                                    "nr-rrc.beamManagementSSB_CSI_RS_element": {
+                                      "per.optional_field_bit": "1",
+                                      "per.enum_index": "5",
+                                      "nr-rrc.maxNumberSSB_CSI_RS_ResourceOneTx": "1",
+                                      "nr-rrc.maxNumberCSI_RS_Resource": "4",
+                                      "nr-rrc.maxNumberCSI_RS_ResourceTwoTx": "2",
+                                      "nr-rrc.supportedCSI_RS_Density": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_RS_Resource": "5"
+                                    },
+                                    "nr-rrc.codebookParameters_element": {
+                                      "per.optional_field_bit": "0",
+                                      "nr-rrc.type1_element": {
+                                        "per.optional_field_bit": "0",
+                                        "nr-rrc.singlePanel_element": {
+                                          "per.sequence_of_length": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList": "2",
+                                          "nr-rrc.supportedCSI_RS_ResourceList_tree": {
+                                            "Item 0": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "1",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "1",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "32"
+                                              }
+                                            },
+                                            "Item 1": {
+                                              "nr-rrc.SupportedCSI_RS_Resource_element": {
+                                                "per.enum_index": "2",
+                                                "nr-rrc.maxNumberTxPortsPerResource": "2",
+                                                "nr-rrc.maxNumberResourcesPerBand": "8",
+                                                "nr-rrc.totalNumberTxPortsPerBand": "64"
+                                              }
+                                            }
+                                          },
+                                          "per.enum_index": "0",
+                                          "nr-rrc.modes": "0",
+                                          "nr-rrc.maxNumberCSI_RS_PerResourceSet": "4"
+                                        }
+                                      }
+                                    },
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedback_element": {
+                                      "nr-rrc.maxConfigNumberNZP_CSI_RS_PerCC": "8",
+                                      "nr-rrc.maxConfigNumberPortsAcrossNZP_CSI_RS_PerCC": "64",
+                                      "per.enum_index": "3",
+                                      "nr-rrc.maxConfigNumberCSI_IM_PerCC": "3",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_PerCC": "4",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_PerCC": "32"
+                                    },
+                                    "nr-rrc.csi_ReportFramework_element": {
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForCSI_Report": "2",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForCSI_Report": "0",
+                                      "nr-rrc.maxNumberPeriodicCSI_PerBWP_ForBeamReport": "2",
+                                      "nr-rrc.maxNumberAperiodicCSI_PerBWP_ForBeamReport": "2",
+                                      "per.enum_index": "4",
+                                      "nr-rrc.maxNumberAperiodicCSI_triggeringStatePerCC": "4",
+                                      "nr-rrc.maxNumberSemiPersistentCSI_PerBWP_ForBeamReport": "0",
+                                      "nr-rrc.simultaneousCSI_ReportsPerCC": "4"
+                                    },
+                                    "nr-rrc.csi_RS_ForTracking_element": {
+                                      "nr-rrc.maxBurstLength": "2",
+                                      "nr-rrc.maxSimultaneousResourceSetsPerCC": "1",
+                                      "nr-rrc.maxConfiguredResourceSetsPerCC": "8",
+                                      "nr-rrc.maxConfiguredResourceSetsAllCC": "16"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.multipleTCI": "0",
+                                  "nr-rrc.pusch_256QAM": "0",
+                                  "nr-rrc.ue_PowerClass": "2",
+                                  "nr-rrc.rateMatchingLTE_CRS": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.channelBWs_DL": "0",
+                                  "nr-rrc.channelBWs_DL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_15kHz": "f0:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_DL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  },
+                                  "nr-rrc.channelBWs_UL": "0",
+                                  "nr-rrc.channelBWs_UL_tree": {
+                                    "nr-rrc.fr1_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_15kHz": "f0:00",
+                                      "nr-rrc.scs_30kHz": "00:00",
+                                      "nr-rrc.bandNR.channelBWs_UL.fr1.scs_60kHz": "00:00"
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "nr-rrc.supportedBandCombinationList": "2",
+                            "nr-rrc.supportedBandCombinationList_tree": {
+                              "Item 0": {
+                                "nr-rrc.BandCombination_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.sequence_of_length": "2",
+                                  "nr-rrc.bandList": "2",
+                                  "nr-rrc.bandList_tree": {
+                                    "Item 0": {
+                                      "per.choice_index": "1",
+                                      "nr-rrc.BandParameters": "1",
+                                      "nr-rrc.BandParameters_tree": {
+                                        "nr-rrc.nr_element": {
+                                          "per.optional_field_bit": "0",
+                                          "nr-rrc.bandNR": "28",
+                                          "per.extension_present_bit": "0",
+                                          "per.enum_index": "0",
+                                          "nr-rrc.ca_BandwidthClassDL_NR": "0"
+                                        }
+                                      }
+                                    },
+                                    "Item 1": {
+                                      "per.choice_index": "1",
+                                      "nr-rrc.BandParameters": "1",
+                                      "nr-rrc.BandParameters_tree": {
+                                        "nr-rrc.nr_element": {
+                                          "per.optional_field_bit": "1",
+                                          "nr-rrc.bandNR": "78",
+                                          "per.extension_present_bit": "0",
+                                          "per.enum_index": "0",
+                                          "nr-rrc.ca_BandwidthClassDL_NR": "0",
+                                          "nr-rrc.ca_BandwidthClassUL_NR": "0"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "nr-rrc.featureSetCombination": "0",
+                                  "nr-rrc.ca_ParametersNR_element": {
+                                    "per.extension_bit": "0",
+                                    "per.optional_field_bit": "0",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.simultaneousRxTxInterBandCA": "0"
+                                  },
+                                  "per.bit_string_length": "1",
+                                  "nr-rrc.supportedBandwidthCombinationSet": "80",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.powerClass_v1530": "0"
+                                }
+                              },
+                              "Item 1": {
+                                "nr-rrc.BandCombination_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "2",
+                                  "nr-rrc.bandList": "2",
+                                  "nr-rrc.bandList_tree": {
+                                    "Item 0": {
+                                      "per.choice_index": "1",
+                                      "nr-rrc.BandParameters": "1",
+                                      "nr-rrc.BandParameters_tree": {
+                                        "nr-rrc.nr_element": {
+                                          "per.optional_field_bit": "1",
+                                          "nr-rrc.bandNR": "28",
+                                          "per.extension_present_bit": "0",
+                                          "per.enum_index": "0",
+                                          "nr-rrc.ca_BandwidthClassDL_NR": "0",
+                                          "nr-rrc.ca_BandwidthClassUL_NR": "0"
+                                        }
+                                      }
+                                    },
+                                    "Item 1": {
+                                      "per.choice_index": "1",
+                                      "nr-rrc.BandParameters": "1",
+                                      "nr-rrc.BandParameters_tree": {
+                                        "nr-rrc.nr_element": {
+                                          "per.optional_field_bit": "0",
+                                          "nr-rrc.bandNR": "78",
+                                          "per.extension_present_bit": "0",
+                                          "per.enum_index": "0",
+                                          "nr-rrc.ca_BandwidthClassDL_NR": "0"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "nr-rrc.featureSetCombination": "1",
+                                  "nr-rrc.ca_ParametersNR_element": {
+                                    "per.extension_bit": "0",
+                                    "per.optional_field_bit": "0",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.simultaneousRxTxInterBandCA": "0",
+                                    "nr-rrc.diffNumerologyWithinPUCCH_GroupSmallerSCS": "0"
+                                  },
+                                  "per.bit_string_length": "1",
+                                  "nr-rrc.supportedBandwidthCombinationSet": "80"
+                                }
+                              }
+                            },
+                            "nr-rrc": "NR Radio Resource Control (RRC) protocol",
+                            "nr-rrc.appliedFreqBandListFilter": "5",
+                            "nr-rrc.appliedFreqBandListFilter_tree": {
+                              "Item 0": {
+                                "per.choice_index": "1",
+                                "nr-rrc.FreqBandInformation": "1",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationNR_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandNR": "78"
+                                  }
+                                }
+                              },
+                              "Item 1": {
+                                "per.choice_index": "1",
+                                "nr-rrc.FreqBandInformation": "1",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationNR_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandNR": "28"
+                                  }
+                                }
+                              },
+                              "Item 2": {
+                                "per.choice_index": "0",
+                                "nr-rrc.FreqBandInformation": "0",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationEUTRA_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandEUTRA": "40"
+                                  }
+                                }
+                              },
+                              "Item 3": {
+                                "per.choice_index": "0",
+                                "nr-rrc.FreqBandInformation": "0",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationEUTRA_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandEUTRA": "5"
+                                  }
+                                }
+                              },
+                              "Item 4": {
+                                "per.choice_index": "0",
+                                "nr-rrc.FreqBandInformation": "0",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationEUTRA_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandEUTRA": "3"
+                                  }
+                                }
+                              }
+                            },
+                            "per.small_number_bit": "0",
+                            "per.num_sequence_extensions": "2",
+                            "per.extension_present_bit": "1",
+                            "per.open_type_length": "3",
+                            "nr-rrc.supportedBandCombinationList_v1540": "2",
+                            "nr-rrc.supportedBandCombinationList_v1540_tree": {
+                              "Item 0": {
+                                "nr-rrc.BandCombination_v1540_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.sequence_of_length": "2",
+                                  "nr-rrc.bandList_v1540": "2",
+                                  "nr-rrc.bandList_v1540_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.BandParameters_v1540_element": {
+                                        "per.optional_field_bit": "1",
+                                        "nr-rrc.srs_TxSwitch_element": {
+                                          "per.optional_field_bit": "0",
+                                          "per.enum_index": "7",
+                                          "nr-rrc.supportedSRS_TxPortSwitch": "7"
+                                        }
+                                      }
+                                    },
+                                    "Item 1": {
+                                      "nr-rrc.BandParameters_v1540_element": {
+                                        "per.optional_field_bit": "1",
+                                        "nr-rrc.srs_TxSwitch_element": {
+                                          "per.optional_field_bit": "0",
+                                          "per.enum_index": "1",
+                                          "nr-rrc.supportedSRS_TxPortSwitch": "1"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "nr-rrc.ca_ParametersNR_v1540_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedbackPerBandComb_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_ActBWP_AllCC": "8",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_ActBWP_AllCC": "64"
+                                    },
+                                    "nr-rrc.simultaneousCSI_ReportsAllCC": "8"
+                                  }
+                                }
+                              },
+                              "Item 1": {
+                                "nr-rrc.BandCombination_v1540_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.sequence_of_length": "2",
+                                  "nr-rrc.bandList_v1540": "2",
+                                  "nr-rrc.bandList_v1540_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.BandParameters_v1540_element": {
+                                        "per.optional_field_bit": "1",
+                                        "nr-rrc.srs_TxSwitch_element": {
+                                          "per.optional_field_bit": "0",
+                                          "per.enum_index": "7",
+                                          "nr-rrc.supportedSRS_TxPortSwitch": "7"
+                                        }
+                                      }
+                                    },
+                                    "Item 1": {
+                                      "nr-rrc.BandParameters_v1540_element": {
+                                        "per.optional_field_bit": "1",
+                                        "nr-rrc.srs_TxSwitch_element": {
+                                          "per.optional_field_bit": "0",
+                                          "per.enum_index": "1",
+                                          "nr-rrc.supportedSRS_TxPortSwitch": "1"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "nr-rrc.ca_ParametersNR_v1540_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.csi_RS_IM_ReceptionForFeedbackPerBandComb_element": {
+                                      "per.optional_field_bit": "1",
+                                      "nr-rrc.maxNumberSimultaneousNZP_CSI_RS_ActBWP_AllCC": "8",
+                                      "nr-rrc.totalNumberPortsSimultaneousNZP_CSI_RS_ActBWP_AllCC": "64"
+                                    },
+                                    "nr-rrc.simultaneousCSI_ReportsAllCC": "8"
+                                  }
+                                }
+                              }
+                            },
+                            "nr-rrc.supportedBandCombinationList_v1560": "2",
+                            "nr-rrc.supportedBandCombinationList_v1560_tree": {
+                              "Item 0": {
+                                "nr-rrc.BandCombination_v1560_element": {
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.ca_ParametersNR_v1560_element": {
+                                    "per.optional_field_bit": "1",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.diffNumerologyWithinPUCCH_GroupLargerSCS": "0"
+                                  }
+                                }
+                              },
+                              "Item 1": {
+                                "nr-rrc.BandCombination_v1560_element": {
+                                  "per.optional_field_bit": "1",
+                                  "nr-rrc.ca_ParametersNR_v1560_element": {
+                                    "per.optional_field_bit": "0"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "nr-rrc.measAndMobParameters_element": {
+                            "per.optional_field_bit": "1",
+                            "nr-rrc.measAndMobParametersCommon_element": {
+                              "per.extension_bit": "1",
+                              "per.optional_field_bit": "0",
+                              "per.enum_index": "0",
+                              "nr-rrc.ssb_RLM": "0",
+                              "per.small_number_bit": "0",
+                              "per.num_sequence_extensions": "3",
+                              "per.extension_present_bit": "0",
+                              "per.open_type_length": "1",
+                              "nr-rrc.eventB_MeasAndReport": "0",
+                              "nr-rrc.handoverFDD_TDD": "0",
+                              "nr-rrc.eutra_CGI_Reporting": "0",
+                              "nr-rrc.nr_CGI_Reporting": "0",
+                              "nr-rrc.periodicEUTRA_MeasAndReport": "0"
+                            },
+                            "nr-rrc.measAndMobParametersXDD_Diff_element": {
+                              "per.extension_bit": "1",
+                              "per.optional_field_bit": "0",
+                              "per.enum_index": "0",
+                              "nr-rrc.intraAndInterF_MeasAndReport": "0",
+                              "nr-rrc.eventA_MeasAndReport": "0",
+                              "per.small_number_bit": "0",
+                              "per.num_sequence_extensions": "1",
+                              "per.extension_present_bit": "0",
+                              "per.open_type_length": "1",
+                              "nr-rrc.handoverInterF": "0",
+                              "nr-rrc.handoverLTE_EPC": "0"
+                            },
+                            "nr-rrc.measAndMobParametersFRX_Diff_element": {
+                              "per.extension_bit": "1",
+                              "per.optional_field_bit": "1",
+                              "per.enum_index": "0",
+                              "nr-rrc.ss_SINR_Meas": "0",
+                              "per.small_number_bit": "0",
+                              "per.num_sequence_extensions": "2",
+                              "per.extension_present_bit": "1",
+                              "per.open_type_length": "1",
+                              "nr-rrc.handoverInterF": "0",
+                              "nr-rrc.handoverLTE_EPC": "0",
+                              "nr-rrc.simultaneousRxDataSSB_DiffNumerology": "0"
+                            }
+                          },
+                          "nr-rrc.tdd_Add_UE_NR_Capabilities_element": {
+                            "per.optional_field_bit": "0",
+                            "nr-rrc.phy_ParametersXDD_Diff_element": {
+                              "per.extension_bit": "1",
+                              "per.optional_field_bit": "0",
+                              "per.small_number_bit": "0",
+                              "per.num_sequence_extensions": "0",
+                              "per.extension_present_bit": "1",
+                              "per.open_type_length": "1",
+                              "per.enum_index": "0",
+                              "nr-rrc.dl_SchedulingOffset_PDSCH_TypeA": "0"
+                            }
+                          },
+                          "nr-rrc.featureSets_element": {
+                            "per.extension_bit": "1",
+                            "per.optional_field_bit": "0",
+                            "per.sequence_of_length": "12",
+                            "nr-rrc.featureSetsDownlink": "12",
+                            "nr-rrc.featureSetsDownlink_tree": {
+                              "Item 0": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "1"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 1": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "2"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 2": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "2"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 3": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "3"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 4": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "4"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 5": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "5"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 6": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "6"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 7": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "7"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 8": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "8"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 9": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "9"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 10": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "10"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              },
+                              "Item 11": {
+                                "nr-rrc.FeatureSetDownlink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC": "1",
+                                  "nr-rrc.featureSetListPerDownlinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetDownlinkPerCC_Id": "11"
+                                    }
+                                  },
+                                  "per.enum_index": "0",
+                                  "nr-rrc.ue_SpecificUL_DL_Assignment": "0"
+                                }
+                              }
+                            },
+                            "nr-rrc.featureSetsDownlinkPerCC": "11",
+                            "nr-rrc.featureSetsDownlinkPerCC_tree": {
+                              "Item 0": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "3",
+                                    "nr-rrc.fr1": "3"
+                                  },
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "0",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 1": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "10",
+                                    "nr-rrc.fr1": "10"
+                                  },
+                                  "nr-rrc.channelBW_90mhz": "0",
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "1",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 2": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "1",
+                                    "nr-rrc.fr1": "1"
+                                  },
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "1",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 3": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "6",
+                                    "nr-rrc.fr1": "6"
+                                  },
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "0",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 4": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "3",
+                                    "nr-rrc.fr1": "3"
+                                  },
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "1",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 5": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "10",
+                                    "nr-rrc.fr1": "10"
+                                  },
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "1",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 6": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "9",
+                                    "nr-rrc.fr1": "9"
+                                  },
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "1",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 7": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "6",
+                                    "nr-rrc.fr1": "6"
+                                  },
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "1",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 8": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "6",
+                                    "nr-rrc.fr1": "6"
+                                  },
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "1",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 9": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "8",
+                                    "nr-rrc.fr1": "8"
+                                  },
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "1",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              },
+                              "Item 10": {
+                                "nr-rrc.FeatureSetDownlinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingDL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthDL": "0",
+                                  "nr-rrc.supportedBandwidthDL_tree": {
+                                    "per.enum_index": "10",
+                                    "nr-rrc.fr1": "10"
+                                  },
+                                  "nr-rrc.channelBW_90mhz": "0",
+                                  "nr-rrc.maxNumberMIMO_LayersPDSCH": "0",
+                                  "nr-rrc.supportedModulationOrderDL": "5"
+                                }
+                              }
+                            },
+                            "nr-rrc.featureSetsUplink": "8",
+                            "nr-rrc.featureSetsUplink_tree": {
+                              "Item 0": {
+                                "nr-rrc.FeatureSetUplink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetUplinkPerCC_Id": "1"
+                                    }
+                                  },
+                                  "nr-rrc.supportedSRS_Resources_element": {
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP": "1",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP_PerSlot": "2",
+                                    "nr-rrc.maxNumberSRS_Ports_PerResource": "0"
+                                  }
+                                }
+                              },
+                              "Item 1": {
+                                "nr-rrc.FeatureSetUplink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetUplinkPerCC_Id": "2"
+                                    }
+                                  },
+                                  "nr-rrc.supportedSRS_Resources_element": {
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP": "1",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP_PerSlot": "2",
+                                    "nr-rrc.maxNumberSRS_Ports_PerResource": "0"
+                                  }
+                                }
+                              },
+                              "Item 2": {
+                                "nr-rrc.FeatureSetUplink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetUplinkPerCC_Id": "3"
+                                    }
+                                  },
+                                  "nr-rrc.supportedSRS_Resources_element": {
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP": "1",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP_PerSlot": "2",
+                                    "nr-rrc.maxNumberSRS_Ports_PerResource": "0"
+                                  }
+                                }
+                              },
+                              "Item 3": {
+                                "nr-rrc.FeatureSetUplink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetUplinkPerCC_Id": "4"
+                                    }
+                                  },
+                                  "nr-rrc.supportedSRS_Resources_element": {
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP": "1",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP_PerSlot": "2",
+                                    "nr-rrc.maxNumberSRS_Ports_PerResource": "0"
+                                  }
+                                }
+                              },
+                              "Item 4": {
+                                "nr-rrc.FeatureSetUplink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetUplinkPerCC_Id": "5"
+                                    }
+                                  },
+                                  "nr-rrc.supportedSRS_Resources_element": {
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP": "1",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP_PerSlot": "2",
+                                    "nr-rrc.maxNumberSRS_Ports_PerResource": "0"
+                                  }
+                                }
+                              },
+                              "Item 5": {
+                                "nr-rrc.FeatureSetUplink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetUplinkPerCC_Id": "6"
+                                    }
+                                  },
+                                  "nr-rrc.supportedSRS_Resources_element": {
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP": "1",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP_PerSlot": "2",
+                                    "nr-rrc.maxNumberSRS_Ports_PerResource": "0"
+                                  }
+                                }
+                              },
+                              "Item 6": {
+                                "nr-rrc.FeatureSetUplink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetUplinkPerCC_Id": "7"
+                                    }
+                                  },
+                                  "nr-rrc.supportedSRS_Resources_element": {
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP": "1",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP_PerSlot": "2",
+                                    "nr-rrc.maxNumberSRS_Ports_PerResource": "0"
+                                  }
+                                }
+                              },
+                              "Item 7": {
+                                "nr-rrc.FeatureSetUplink_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC": "1",
+                                  "nr-rrc.featureSetListPerUplinkCC_tree": {
+                                    "Item 0": {
+                                      "nr-rrc.FeatureSetUplinkPerCC_Id": "8"
+                                    }
+                                  },
+                                  "nr-rrc.supportedSRS_Resources_element": {
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberAperiodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP": "4",
+                                    "nr-rrc.maxNumberPeriodicSRS_PerBWP_PerSlot": "6",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP": "1",
+                                    "nr-rrc.maxNumberSemiPersistentSRS_PerBWP_PerSlot": "2",
+                                    "nr-rrc.maxNumberSRS_Ports_PerResource": "0"
+                                  }
+                                }
+                              }
+                            },
+                            "nr-rrc.featureSetsUplinkPerCC": "8",
+                            "nr-rrc.featureSetsUplinkPerCC_tree": {
+                              "Item 0": {
+                                "nr-rrc.FeatureSetUplinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingUL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthUL": "0",
+                                  "nr-rrc.supportedBandwidthUL_tree": {
+                                    "per.enum_index": "10",
+                                    "nr-rrc.fr1": "10"
+                                  },
+                                  "nr-rrc.channelBW_90mhz": "0",
+                                  "nr-rrc.mimo_CB_PUSCH_element": {
+                                    "per.optional_field_bit": "1",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberMIMO_LayersCB_PUSCH": "0",
+                                    "nr-rrc.maxNumberSRS_ResourcePerSet": "1"
+                                  },
+                                  "nr-rrc.supportedModulationOrderUL": "5"
+                                }
+                              },
+                              "Item 1": {
+                                "nr-rrc.FeatureSetUplinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingUL": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthUL": "0",
+                                  "nr-rrc.supportedBandwidthUL_tree": {
+                                    "per.enum_index": "3",
+                                    "nr-rrc.fr1": "3"
+                                  },
+                                  "nr-rrc.mimo_CB_PUSCH_element": {
+                                    "per.optional_field_bit": "1",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberMIMO_LayersCB_PUSCH": "0",
+                                    "nr-rrc.maxNumberSRS_ResourcePerSet": "1"
+                                  },
+                                  "nr-rrc.supportedModulationOrderUL": "5"
+                                }
+                              },
+                              "Item 2": {
+                                "nr-rrc.FeatureSetUplinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingUL": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthUL": "0",
+                                  "nr-rrc.supportedBandwidthUL_tree": {
+                                    "per.enum_index": "1",
+                                    "nr-rrc.fr1": "1"
+                                  },
+                                  "nr-rrc.mimo_CB_PUSCH_element": {
+                                    "per.optional_field_bit": "1",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberMIMO_LayersCB_PUSCH": "0",
+                                    "nr-rrc.maxNumberSRS_ResourcePerSet": "1"
+                                  },
+                                  "nr-rrc.supportedModulationOrderUL": "5"
+                                }
+                              },
+                              "Item 3": {
+                                "nr-rrc.FeatureSetUplinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingUL": "0",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthUL": "0",
+                                  "nr-rrc.supportedBandwidthUL_tree": {
+                                    "per.enum_index": "6",
+                                    "nr-rrc.fr1": "6"
+                                  },
+                                  "nr-rrc.mimo_CB_PUSCH_element": {
+                                    "per.optional_field_bit": "1",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberMIMO_LayersCB_PUSCH": "0",
+                                    "nr-rrc.maxNumberSRS_ResourcePerSet": "1"
+                                  },
+                                  "nr-rrc.supportedModulationOrderUL": "5"
+                                }
+                              },
+                              "Item 4": {
+                                "nr-rrc.FeatureSetUplinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingUL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthUL": "0",
+                                  "nr-rrc.supportedBandwidthUL_tree": {
+                                    "per.enum_index": "10",
+                                    "nr-rrc.fr1": "10"
+                                  },
+                                  "nr-rrc.mimo_CB_PUSCH_element": {
+                                    "per.optional_field_bit": "1",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberMIMO_LayersCB_PUSCH": "0",
+                                    "nr-rrc.maxNumberSRS_ResourcePerSet": "1"
+                                  },
+                                  "nr-rrc.supportedModulationOrderUL": "5"
+                                }
+                              },
+                              "Item 5": {
+                                "nr-rrc.FeatureSetUplinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingUL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthUL": "0",
+                                  "nr-rrc.supportedBandwidthUL_tree": {
+                                    "per.enum_index": "9",
+                                    "nr-rrc.fr1": "9"
+                                  },
+                                  "nr-rrc.mimo_CB_PUSCH_element": {
+                                    "per.optional_field_bit": "1",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberMIMO_LayersCB_PUSCH": "0",
+                                    "nr-rrc.maxNumberSRS_ResourcePerSet": "1"
+                                  },
+                                  "nr-rrc.supportedModulationOrderUL": "5"
+                                }
+                              },
+                              "Item 6": {
+                                "nr-rrc.FeatureSetUplinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingUL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthUL": "0",
+                                  "nr-rrc.supportedBandwidthUL_tree": {
+                                    "per.enum_index": "6",
+                                    "nr-rrc.fr1": "6"
+                                  },
+                                  "nr-rrc.mimo_CB_PUSCH_element": {
+                                    "per.optional_field_bit": "1",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberMIMO_LayersCB_PUSCH": "0",
+                                    "nr-rrc.maxNumberSRS_ResourcePerSet": "1"
+                                  },
+                                  "nr-rrc.supportedModulationOrderUL": "5"
+                                }
+                              },
+                              "Item 7": {
+                                "nr-rrc.FeatureSetUplinkPerCC_element": {
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "5",
+                                  "nr-rrc.supportedSubcarrierSpacingUL": "1",
+                                  "per.choice_index": "0",
+                                  "nr-rrc.supportedBandwidthUL": "0",
+                                  "nr-rrc.supportedBandwidthUL_tree": {
+                                    "per.enum_index": "8",
+                                    "nr-rrc.fr1": "8"
+                                  },
+                                  "nr-rrc.mimo_CB_PUSCH_element": {
+                                    "per.optional_field_bit": "1",
+                                    "per.enum_index": "0",
+                                    "nr-rrc.maxNumberMIMO_LayersCB_PUSCH": "0",
+                                    "nr-rrc.maxNumberSRS_ResourcePerSet": "1"
+                                  },
+                                  "nr-rrc.supportedModulationOrderUL": "5"
+                                }
+                              }
+                            },
+                            "per.small_number_bit": "0",
+                            "per.num_sequence_extensions": "1",
+                            "per.extension_present_bit": "0",
+                            "per.open_type_length": "16",
+                            "nr-rrc.featureSetsDownlink_v1540": "12",
+                            "nr-rrc.featureSetsDownlink_v1540_tree": {
+                              "Item 0": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.additionalDMRS_DL_Alt": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 1": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 2": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 3": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.additionalDMRS_DL_Alt": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 4": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.additionalDMRS_DL_Alt": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 5": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.additionalDMRS_DL_Alt": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 6": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 7": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 8": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 9": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.additionalDMRS_DL_Alt": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 10": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              },
+                              "Item 11": {
+                                "nr-rrc.FeatureSetDownlink_v1540_element": {
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.twoFL_DMRS_TwoAdditionalDMRS_DL": "0"
+                                }
+                              }
+                            }
+                          },
+                          "per.sequence_of_length": "2",
+                          "nr-rrc.featureSetCombinations": "2",
+                          "nr-rrc.featureSetCombinations_tree": {
+                            "Item 0": {
+                              "per.sequence_of_length": "2",
+                              "nr-rrc.FeatureSetCombination": "2",
+                              "nr-rrc.FeatureSetCombination_tree": {
+                                "Item 0": {
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.FeatureSetsPerBand": "1",
+                                  "nr-rrc.FeatureSetsPerBand_tree": {
+                                    "Item 0": {
+                                      "per.choice_index": "1",
+                                      "nr-rrc.FeatureSet": "1",
+                                      "nr-rrc.FeatureSet_tree": {
+                                        "nr-rrc.nr_element": {
+                                          "nr-rrc.downlinkSetNR": "1",
+                                          "nr-rrc.uplinkSetNR": "0"
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "Item 1": {
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.FeatureSetsPerBand": "1",
+                                  "nr-rrc.FeatureSetsPerBand_tree": {
+                                    "Item 0": {
+                                      "per.choice_index": "1",
+                                      "nr-rrc.FeatureSet": "1",
+                                      "nr-rrc.FeatureSet_tree": {
+                                        "nr-rrc.nr_element": {
+                                          "nr-rrc.downlinkSetNR": "2",
+                                          "nr-rrc.uplinkSetNR": "1"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "Item 1": {
+                              "per.sequence_of_length": "2",
+                              "nr-rrc.FeatureSetCombination": "2",
+                              "nr-rrc.FeatureSetCombination_tree": {
+                                "Item 0": {
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.FeatureSetsPerBand": "1",
+                                  "nr-rrc.FeatureSetsPerBand_tree": {
+                                    "Item 0": {
+                                      "per.choice_index": "1",
+                                      "nr-rrc.FeatureSet": "1",
+                                      "nr-rrc.FeatureSet_tree": {
+                                        "nr-rrc.nr_element": {
+                                          "nr-rrc.downlinkSetNR": "1",
+                                          "nr-rrc.uplinkSetNR": "2"
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "Item 1": {
+                                  "per.sequence_of_length": "1",
+                                  "nr-rrc.FeatureSetsPerBand": "1",
+                                  "nr-rrc.FeatureSetsPerBand_tree": {
+                                    "Item 0": {
+                                      "per.choice_index": "1",
+                                      "nr-rrc.FeatureSet": "1",
+                                      "nr-rrc.FeatureSet_tree": {
+                                        "nr-rrc.nr_element": {
+                                          "nr-rrc.downlinkSetNR": "3",
+                                          "nr-rrc.uplinkSetNR": "0"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "nr-rrc.nonCriticalExtension_element": {
+                            "per.optional_field_bit": "1",
+                            "nr-rrc.interRAT_Parameters_element": {
+                              "per.extension_bit": "0",
+                              "per.optional_field_bit": "1",
+                              "nr-rrc.eutra_element": {
+                                "per.extension_bit": "0",
+                                "per.optional_field_bit": "0",
+                                "per.sequence_of_length": "7",
+                                "nr-rrc.supportedBandListEUTRA": "7",
+                                "nr-rrc.supportedBandListEUTRA_tree": {
+                                  "Item 0": {
+                                    "nr-rrc.FreqBandIndicatorEUTRA": "1"
+                                  },
+                                  "Item 1": {
+                                    "nr-rrc.FreqBandIndicatorEUTRA": "3"
+                                  },
+                                  "Item 2": {
+                                    "nr-rrc.FreqBandIndicatorEUTRA": "5"
+                                  },
+                                  "Item 3": {
+                                    "nr-rrc.FreqBandIndicatorEUTRA": "8"
+                                  },
+                                  "Item 4": {
+                                    "nr-rrc.FreqBandIndicatorEUTRA": "28"
+                                  },
+                                  "Item 5": {
+                                    "nr-rrc.FreqBandIndicatorEUTRA": "40"
+                                  },
+                                  "Item 6": {
+                                    "nr-rrc.FreqBandIndicatorEUTRA": "41"
+                                  }
+                                },
+                                "nr-rrc.eutra_ParametersCommon_element": {
+                                  "per.extension_bit": "0",
+                                  "per.optional_field_bit": "0",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.mfbi_EUTRA": "0"
+                                }
+                              }
+                            },
+                            "nr-rrc.nonCriticalExtension_element": {
+                              "per.optional_field_bit": "0",
+                              "per.enum_index": "0",
+                              "nr-rrc.overheatingInd": "0",
+                              "nr-rrc.ims_Parameters_element": {
+                                "per.extension_bit": "0",
+                                "per.optional_field_bit": "1",
+                                "nr-rrc.ims_ParametersFRX_Diff_element": {
+                                  "per.extension_bit": "0",
+                                  "per.optional_field_bit": "1",
+                                  "per.enum_index": "0",
+                                  "nr-rrc.voiceOverNR": "0"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

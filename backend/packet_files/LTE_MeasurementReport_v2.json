@@ -1,0 +1,58 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "53.015485000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "UL_DCCH_Message_element": {
+    "per.choice_index": "0",
+    "uL_DCCH_Message.message": "0",
+    "uL_DCCH_Message.message_tree": {
+      "per.choice_index": "1",
+      "c1": "1",
+      "c1_tree": {
+        "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+        "measurementReport_element": {
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "measurementReport_r8_element": {
+                "per.optional_field_bit": "0",
+                "measResults_element": {
+                  "per.extension_bit": "0",
+                  "per.optional_field_bit": "1",
+                  "measId": "6",
+                  "measResultPCell_element": {
+                    "rsrpResult": "34",
+                    "rsrqResult": "4"
+                  },
+                  "per.choice_index": "0",
+                  "measResultNeighCells": "0",
+                  "measResultNeighCells_tree": {
+                    "per.sequence_of_length": "1",
+                    "measResultListEUTRA": "1",
+                    "measResultListEUTRA_tree": {
+                      "Item 0": {
+                        "MeasResultEUTRA_element": {
+                          "per.optional_field_bit": "0",
+                          "physCellId": "236",
+                          "measResult_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "1",
+                            "rsrpResult": "45",
+                            "rsrqResult": "15"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "52.009807000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "BCCH_DL_SCH_Message_element": {
+    "per.choice_index": "0",
+    "bCCH_DL_SCH_Message.message": "0",
+    "bCCH_DL_SCH_Message.message_tree": {
+      "per.choice_index": "0",
+      "c1": "0",
+      "c1_tree": {
+        "systemInformation_element": {
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "systemInformation_r8_element": {
+              "per.optional_field_bit": "0",
+              "per.sequence_of_length": "1",
+              "sib_TypeAndInfo": "1",
+              "sib_TypeAndInfo_tree": {
+                "Item 0": {
+                  "per.extension_bit": "1",
+                  "per.small_number_bit": "0",
+                  "per.choice_extension_index": "10",
+                  "per.open_type_length": "28",
+                  "sib_TypeAndInfo_item": "20",
+                  "sib_TypeAndInfo_item_tree": {
+                    "sib24_v1530_element": {
+                      "per.extension_bit": "0",
+                      "per.optional_field_bit": "0",
+                      "per.sequence_of_length": "2",
+                      "carrierFreqListNR_r15": "2",
+                      "carrierFreqListNR_r15_tree": {
+                        "Item 0": {
+                          "CarrierFreqNR_r15_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "1",
+                            "carrierFreq_r15": "634080",
+                            "measTimingConfig_r15_element": {
+                              "per.choice_index": "2",
+                              "periodicityAndOffset_r15": "2",
+                              "periodicityAndOffset_r15_tree": {
+                                "sf20_r15": "0"
+                              },
+                              "per.enum_index": "4",
+                              "ssb_Duration_r15": "4"
+                            },
+                            "per.enum_index": "1",
+                            "subcarrierSpacingSSB_r15": "1",
+                            "cellReselectionPriority_r15": "7",
+                            "cellReselectionSubPriority_r15": "1",
+                            "threshX_High_r15": "10",
+                            "threshX_Low_r15": "20",
+                            "q_RxLevMin_r15": "-64",
+                            "p_MaxNR_r15": "23",
+                            "deriveSSB_IndexFromCell_r15": "0",
+                            "maxRS_IndexCellQual_r15": "2",
+                            "threshRS_Index_r15_element": {
+                              "per.optional_field_bit": "1",
+                              "nr_RSRP_r15": "35",
+                              "nr_RSRQ_r15": "8",
+                              "nr_SINR_r15": "32"
+                            }
+                          }
+                        },
+                        "Item 1": {
+                          "CarrierFreqNR_r15_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "1",
+                            "carrierFreq_r15": "156510",
+                            "measTimingConfig_r15_element": {
+                              "per.choice_index": "2",
+                              "periodicityAndOffset_r15": "2",
+                              "periodicityAndOffset_r15_tree": {
+                                "sf20_r15": "0"
+                              },
+                              "per.enum_index": "4",
+                              "ssb_Duration_r15": "4"
+                            },
+                            "per.enum_index": "0",
+                            "subcarrierSpacingSSB_r15": "0",
+                            "cellReselectionPriority_r15": "7",
+                            "cellReselectionSubPriority_r15": "0",
+                            "threshX_High_r15": "12",
+                            "threshX_Low_r15": "20",
+                            "q_RxLevMin_r15": "-64",
+                            "p_MaxNR_r15": "23",
+                            "deriveSSB_IndexFromCell_r15": "0",
+                            "maxRS_IndexCellQual_r15": "2",
+                            "threshRS_Index_r15_element": {
+                              "per.optional_field_bit": "1",
+                              "nr_RSRP_r15": "35",
+                              "nr_RSRQ_r15": "8",
+                              "nr_SINR_r15": "32"
+                            }
+                          }
+                        }
+                      },
+                      "t_ReselectionNR_r15": "1"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

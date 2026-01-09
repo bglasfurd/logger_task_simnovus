@@ -1,0 +1,31 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "53.015846000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "DL_DCCH_Message_element": {
+    "per.choice_index": "0",
+    "dL_DCCH_Message.message": "0",
+    "dL_DCCH_Message.message_tree": {
+      "per.choice_index": "9",
+      "c1": "9",
+      "c1_tree": {
+        "ueInformationRequest_r9_element": {
+          "rrc_TransactionIdentifier": "1",
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "ueInformationRequest_r9_element": {
+                "per.optional_field_bit": "0",
+                "rach_ReportReq_r9": "1",
+                "rlf_ReportReq_r9": "1"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

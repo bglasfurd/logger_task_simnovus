@@ -1,0 +1,141 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "52.210493000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "DL_DCCH_Message_element": {
+    "per.choice_index": "0",
+    "dL_DCCH_Message.message": "0",
+    "dL_DCCH_Message.message_tree": {
+      "per.choice_index": "7",
+      "c1": "7",
+      "c1_tree": {
+        "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+        "ueCapabilityEnquiry_element": {
+          "rrc_TransactionIdentifier": "2",
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "ueCapabilityEnquiry_r8_element": {
+                "per.optional_field_bit": "1",
+                "per.sequence_of_length": "4",
+                "ue_CapabilityRequest": "4",
+                "ue_CapabilityRequest_tree": {
+                  "Item 0": {
+                    "per.extension_present_bit": "0",
+                    "per.enum_index": "0",
+                    "RAT_Type": "0"
+                  },
+                  "Item 1": {
+                    "per.extension_present_bit": "0",
+                    "per.enum_index": "1",
+                    "RAT_Type": "1"
+                  },
+                  "Item 2": {
+                    "per.extension_present_bit": "0",
+                    "per.enum_index": "2",
+                    "RAT_Type": "2"
+                  },
+                  "Item 3": {
+                    "per.extension_present_bit": "0",
+                    "per.enum_index": "3",
+                    "RAT_Type": "3"
+                  }
+                },
+                "nonCriticalExtension_element": {
+                  "per.optional_field_bit": "1",
+                  "nonCriticalExtension_element": {
+                    "per.optional_field_bit": "1",
+                    "per.sequence_of_length": "3",
+                    "requestedFrequencyBands_r11": "3",
+                    "requestedFrequencyBands_r11_tree": {
+                      "Item 0": {
+                        "FreqBandIndicator_r11": "3"
+                      },
+                      "Item 1": {
+                        "FreqBandIndicator_r11": "40"
+                      },
+                      "Item 2": {
+                        "FreqBandIndicator_r11": "5"
+                      }
+                    },
+                    "nonCriticalExtension_element": {
+                      "per.optional_field_bit": "1",
+                      "nonCriticalExtension_element": {
+                        "per.optional_field_bit": "1",
+                        "nonCriticalExtension_element": {
+                          "per.optional_field_bit": "0",
+                          "per.octet_string_length": "10",
+                          "requestedFreqBandsNR_MRDC_r15": "00:90:13:60:0d:82:70:08:00:80",
+                          "requestedFreqBandsNR_MRDC_r15_tree": {
+                            "nr-rrc": "NR Radio Resource Control (RRC) protocol",
+                            "per.sequence_of_length": "5",
+                            "nr-rrc.FreqBandList": "5",
+                            "nr-rrc.FreqBandList_tree": {
+                              "Item 0": {
+                                "per.choice_index": "1",
+                                "nr-rrc.FreqBandInformation": "1",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationNR_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandNR": "78"
+                                  }
+                                }
+                              },
+                              "Item 1": {
+                                "per.choice_index": "1",
+                                "nr-rrc.FreqBandInformation": "1",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationNR_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandNR": "28"
+                                  }
+                                }
+                              },
+                              "Item 2": {
+                                "per.choice_index": "0",
+                                "nr-rrc.FreqBandInformation": "0",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationEUTRA_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandEUTRA": "40"
+                                  }
+                                }
+                              },
+                              "Item 3": {
+                                "per.choice_index": "0",
+                                "nr-rrc.FreqBandInformation": "0",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationEUTRA_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandEUTRA": "5"
+                                  }
+                                }
+                              },
+                              "Item 4": {
+                                "per.choice_index": "0",
+                                "nr-rrc.FreqBandInformation": "0",
+                                "nr-rrc.FreqBandInformation_tree": {
+                                  "nr-rrc.bandInformationEUTRA_element": {
+                                    "per.optional_field_bit": "0",
+                                    "nr-rrc.bandEUTRA": "3"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

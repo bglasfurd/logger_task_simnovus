@@ -1,0 +1,74 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "169.942084000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "DL_DCCH_Message_element": {
+    "per.choice_index": "0",
+    "dL_DCCH_Message.message": "0",
+    "dL_DCCH_Message.message_tree": {
+      "per.choice_index": "4",
+      "c1": "4",
+      "c1_tree": {
+        "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+        "rrcConnectionReconfiguration_element": {
+          "rrc_TransactionIdentifier": "1",
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "rrcConnectionReconfiguration_r8_element": {
+                "per.optional_field_bit": "0",
+                "measConfig_element": {
+                  "per.extension_bit": "0",
+                  "per.optional_field_bit": "0",
+                  "per.choice_index": "1",
+                  "measGapConfig": "1",
+                  "measGapConfig_tree": {
+                    "measGapConfig.setup_element": {
+                      "per.extension_bit": "0",
+                      "per.choice_index": "1",
+                      "gapOffset": "1",
+                      "gapOffset_tree": {
+                        "gp1": "12"
+                      }
+                    }
+                  }
+                },
+                "per.sequence_of_length": "1",
+                "dedicatedInfoNASList": "1",
+                "dedicatedInfoNASList_tree": {
+                  "Item 0": {
+                    "per.octet_string_length": "10",
+                    "DedicatedInfoNAS": "27:80:24:70:37:0c:19:1b:91:ec",
+                    "DedicatedInfoNAS_tree": {
+                      "nas-eps": {
+                        "nas-eps.security_header_type": "2",
+                        "gsm_a.L3_protocol_discriminator": "0x07",
+                        "nas-eps.msg_auth_code": "0x80247037",
+                        "nas-eps.seq_no": "12",
+                        "nas-eps.ciphered_msg": "19:1b:91:ec"
+                      }
+                    }
+                  }
+                },
+                "radioResourceConfigDedicated_element": {
+                  "per.extension_bit": "0",
+                  "per.optional_field_bit": "0",
+                  "per.sequence_of_length": "1",
+                  "drb_ToReleaseList": "1",
+                  "drb_ToReleaseList_tree": {
+                    "Item 0": {
+                      "DRB_Identity": "5"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

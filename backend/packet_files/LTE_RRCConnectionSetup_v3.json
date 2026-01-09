@@ -1,0 +1,171 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "136.186663000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "DL_CCCH_Message_element": {
+    "per.choice_index": "0",
+    "dL_CCCH_Message.message": "0",
+    "dL_CCCH_Message.message_tree": {
+      "per.choice_index": "3",
+      "c1": "3",
+      "c1_tree": {
+        "rrcConnectionSetup_element": {
+          "rrc_TransactionIdentifier": "0",
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "rrcConnectionSetup_r8_element": {
+                "per.optional_field_bit": "0",
+                "radioResourceConfigDedicated_element": {
+                  "per.extension_bit": "0",
+                  "per.optional_field_bit": "1",
+                  "per.sequence_of_length": "1",
+                  "srb_ToAddModList": "1",
+                  "srb_ToAddModList_tree": {
+                    "Item 0": {
+                      "SRB_ToAddMod_element": {
+                        "per.extension_bit": "0",
+                        "per.optional_field_bit": "1",
+                        "srb_Identity": "1",
+                        "per.choice_index": "1",
+                        "rlc_Config": "0",
+                        "rlc_Config_tree": {
+                          "per.extension_bit": "0",
+                          "per.choice_index": "0",
+                          "explicitValue": "0",
+                          "explicitValue_tree": {
+                            "am_element": {
+                              "ul_AM_RLC_element": {
+                                "per.enum_index": "7",
+                                "t_PollRetransmit": "8",
+                                "pollPDU": "7",
+                                "pollByte": "14",
+                                "maxRetxThreshold": "7"
+                              },
+                              "dl_AM_RLC_element": {
+                                "per.enum_index": "0",
+                                "t_Reordering": "7",
+                                "t_StatusProhibit": "0"
+                              }
+                            }
+                          }
+                        },
+                        "logicalChannelConfig": "1",
+                        "logicalChannelConfig_tree": {
+                          "defaultValue_element": ""
+                        }
+                      }
+                    }
+                  },
+                  "per.choice_index": "0",
+                  "mac_MainConfig": "0",
+                  "mac_MainConfig_tree": {
+                    "explicitValue_element": {
+                      "per.extension_bit": "0",
+                      "per.optional_field_bit": "1",
+                      "ul_SCH_Config_element": {
+                        "per.optional_field_bit": "1",
+                        "per.enum_index": "0",
+                        "maxHARQ_Tx": "9",
+                        "periodicBSR_Timer": "0",
+                        "retxBSR_Timer": "0",
+                        "ttiBundling": "0"
+                      },
+                      "per.enum_index": "7",
+                      "timeAlignmentTimerDedicated": "7",
+                      "per.choice_index": "1",
+                      "phr_Config": "1",
+                      "phr_Config_tree": {
+                        "mAC_MainConfig.phr_Config.setup_element": {
+                          "per.enum_index": "2",
+                          "periodicPHR_Timer": "3",
+                          "prohibitPHR_Timer": "4",
+                          "dl_PathlossChange": "2"
+                        }
+                      }
+                    }
+                  },
+                  "physicalConfigDedicated_element": {
+                    "per.extension_bit": "0",
+                    "per.optional_field_bit": "1",
+                    "pdsch_ConfigDedicated_element": {
+                      "per.enum_index": "2",
+                      "p_a": "2"
+                    },
+                    "pusch_ConfigDedicated_element": {
+                      "betaOffset_ACK_Index": "8",
+                      "betaOffset_RI_Index": "5",
+                      "betaOffset_CQI_Index": "11"
+                    },
+                    "uplinkPowerControlDedicated_element": {
+                      "per.optional_field_bit": "1",
+                      "p0_UE_PUSCH": "0",
+                      "per.enum_index": "4",
+                      "deltaMCS_Enabled": "0",
+                      "accumulationEnabled": "1",
+                      "p0_UE_PUCCH": "0",
+                      "pSRS_Offset": "7",
+                      "per.extension_present_bit": "0",
+                      "filterCoefficient": "4"
+                    },
+                    "cqi_ReportConfig_element": {
+                      "per.optional_field_bit": "1",
+                      "per.enum_index": "3",
+                      "cqi_ReportModeAperiodic": "3",
+                      "nomPDSCH_RS_EPRE_Offset": "0",
+                      "per.choice_index": "1",
+                      "cqi_ReportPeriodic": "1",
+                      "cqi_ReportPeriodic_tree": {
+                        "cQI_ReportPeriodic.setup_element": {
+                          "per.optional_field_bit": "0",
+                          "cqi_PUCCH_ResourceIndex": "14",
+                          "cqi_pmi_ConfigIndex": "201",
+                          "per.choice_index": "0",
+                          "cqi_FormatIndicatorPeriodic": "0",
+                          "cqi_FormatIndicatorPeriodic_tree": {
+                            "widebandCQI_element": ""
+                          },
+                          "simultaneousAckNackAndCQI": "1"
+                        }
+                      }
+                    },
+                    "per.choice_index": "1",
+                    "antennaInfo": "0",
+                    "antennaInfo_tree": {
+                      "explicitValue_element": {
+                        "per.optional_field_bit": "0",
+                        "per.enum_index": "1",
+                        "transmissionMode": "1",
+                        "per.choice_index": "0",
+                        "ue_TransmitAntennaSelection": "0",
+                        "ue_TransmitAntennaSelection_tree": {
+                          "release_element": ""
+                        }
+                      }
+                    },
+                    "schedulingRequestConfig": "1",
+                    "schedulingRequestConfig_tree": {
+                      "schedulingRequestConfig.setup_element": {
+                        "sr_PUCCH_ResourceIndex": "76",
+                        "sr_ConfigIndex": "14",
+                        "sr_ConfigIndex_tree": {
+                          "sr_Periodicity": "10",
+                          "sr_SubframeOffset": "9"
+                        },
+                        "per.enum_index": "4",
+                        "dsr_TransMax": "4"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

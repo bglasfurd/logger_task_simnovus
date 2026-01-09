@@ -1,0 +1,60 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "111.213845000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "DL_DCCH_Message_element": {
+    "per.choice_index": "0",
+    "dL_DCCH_Message.message": "0",
+    "dL_DCCH_Message.message_tree": {
+      "per.choice_index": "1",
+      "c1": "1",
+      "c1_tree": {
+        "dlInformationTransfer_element": {
+          "rrc_TransactionIdentifier": "0",
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "dlInformationTransfer_r8_element": {
+                "per.optional_field_bit": "1",
+                "per.choice_index": "0",
+                "dedicatedInfoType": "0",
+                "dedicatedInfoType_tree": {
+                  "per.octet_string_length": "36",
+                  "dedicatedInfoNAS": "07:52:01:43:ec:5f:62:ca:8c:e9:20:5f:f6:ac:8f:ba:ab:ba:ee:10:a6:3a:7c:bd:c8:42:80:00:15:f5:05:04:34:0d:93:10",
+                  "dedicatedInfoNAS_tree": {
+                    "nas-eps": {
+                      "nas-eps.security_header_type": "0",
+                      "gsm_a.L3_protocol_discriminator": "0x07",
+                      "nas-eps.nas_msg_emm_type": "0x52",
+                      "nas-eps.emm.spare_half_octet": "0",
+                      "nas-eps.emm.tsc": "0",
+                      "nas-eps.emm.nas_key_set_id": "1",
+                      "Authentication Parameter RAND - EPS challenge": {
+                        "gsm_a.dtap.rand": "43:ec:5f:62:ca:8c:e9:20:5f:f6:ac:8f:ba:ab:ba:ee"
+                      },
+                      "Authentication Parameter AUTN (UMTS and EPS authentication challenge) - EPS challenge": {
+                        "gsm_a.len": "16",
+                        "gsm_a.dtap.autn": "a6:3a:7c:bd:c8:42:80:00:15:f5:05:04:34:0d:93:10",
+                        "gsm_a.dtap.autn_tree": {
+                          "gsm_a.dtap.autn.sqn_xor_ak": "a6:3a:7c:bd:c8:42",
+                          "gsm_a.dtap.autn.amf": "80:00",
+                          "gsm_a.dtap.autn.mac": "15:f5:05:04:34:0d:93:10"
+                        }
+                      }
+                    }
+                  }
+                },
+                "nonCriticalExtension_element": {
+                  "per.optional_field_bit": "0"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

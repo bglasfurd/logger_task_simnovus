@@ -1,0 +1,58 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "136.186104000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "BCCH_DL_SCH_Message_element": {
+    "per.choice_index": "0",
+    "bCCH_DL_SCH_Message.message": "0",
+    "bCCH_DL_SCH_Message.message_tree": {
+      "per.choice_index": "0",
+      "c1": "0",
+      "c1_tree": {
+        "systemInformation_element": {
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "systemInformation_r8_element": {
+              "per.optional_field_bit": "0",
+              "per.sequence_of_length": "1",
+              "sib_TypeAndInfo": "1",
+              "sib_TypeAndInfo_tree": {
+                "Item 0": {
+                  "per.extension_bit": "0",
+                  "per.choice_index": "1",
+                  "sib_TypeAndInfo_item": "1",
+                  "sib_TypeAndInfo_item_tree": {
+                    "sib3_element": {
+                      "per.extension_bit": "0",
+                      "cellReselectionInfoCommon_element": {
+                        "per.optional_field_bit": "0",
+                        "per.enum_index": "2",
+                        "q_Hyst": "2"
+                      },
+                      "cellReselectionServingFreqInfo_element": {
+                        "per.optional_field_bit": "1",
+                        "s_NonIntraSearch": "10",
+                        "threshServingLow": "10",
+                        "cellReselectionPriority": "5"
+                      },
+                      "intraFreqCellReselectionInfo_element": {
+                        "per.optional_field_bit": "0",
+                        "q_RxLevMin": "-64",
+                        "p_Max": "23",
+                        "s_IntraSearch": "31",
+                        "presenceAntennaPort1": "1",
+                        "neighCellConfig": "1",
+                        "t_ReselectionEUTRA": "1"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

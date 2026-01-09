@@ -1,0 +1,895 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "53.015687000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "DL_DCCH_Message_element": {
+    "per.choice_index": "0",
+    "dL_DCCH_Message.message": "0",
+    "dL_DCCH_Message.message_tree": {
+      "per.choice_index": "4",
+      "c1": "4",
+      "c1_tree": {
+        "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+        "rrcConnectionReconfiguration_element": {
+          "rrc_TransactionIdentifier": "0",
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "rrcConnectionReconfiguration_r8_element": {
+                "per.optional_field_bit": "1",
+                "measConfig_element": {
+                  "per.extension_bit": "0",
+                  "per.optional_field_bit": "0",
+                  "per.sequence_of_length": "8",
+                  "measObjectToAddModList": "8",
+                  "measObjectToAddModList_tree": {
+                    "Item 0": {
+                      "MeasObjectToAddMod_element": {
+                        "measObjectId": "1",
+                        "per.extension_bit": "0",
+                        "per.choice_index": "0",
+                        "measObject": "0",
+                        "measObject_tree": {
+                          "measObjectEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "carrierFreq": "38750",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "5",
+                            "presenceAntennaPort1": "1",
+                            "neighCellConfig": "2",
+                            "measObjectEUTRA_offsetFreq": "15"
+                          }
+                        }
+                      }
+                    },
+                    "Item 1": {
+                      "MeasObjectToAddMod_element": {
+                        "measObjectId": "2",
+                        "per.extension_bit": "0",
+                        "per.choice_index": "0",
+                        "measObject": "0",
+                        "measObject_tree": {
+                          "measObjectEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "carrierFreq": "2463",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "1",
+                            "presenceAntennaPort1": "1",
+                            "neighCellConfig": "0",
+                            "measObjectEUTRA_offsetFreq": "15"
+                          }
+                        }
+                      }
+                    },
+                    "Item 2": {
+                      "MeasObjectToAddMod_element": {
+                        "measObjectId": "3",
+                        "per.extension_bit": "0",
+                        "per.choice_index": "0",
+                        "measObject": "0",
+                        "measObject_tree": {
+                          "measObjectEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "carrierFreq": "38948",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "1",
+                            "presenceAntennaPort1": "1",
+                            "neighCellConfig": "0",
+                            "measObjectEUTRA_offsetFreq": "15"
+                          }
+                        }
+                      }
+                    },
+                    "Item 3": {
+                      "MeasObjectToAddMod_element": {
+                        "measObjectId": "4",
+                        "per.extension_bit": "0",
+                        "per.choice_index": "0",
+                        "measObject": "0",
+                        "measObject_tree": {
+                          "measObjectEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "carrierFreq": "1451",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "1",
+                            "presenceAntennaPort1": "1",
+                            "neighCellConfig": "0",
+                            "measObjectEUTRA_offsetFreq": "15"
+                          }
+                        }
+                      }
+                    },
+                    "Item 4": {
+                      "MeasObjectToAddMod_element": {
+                        "measObjectId": "5",
+                        "per.extension_bit": "0",
+                        "per.choice_index": "0",
+                        "measObject": "0",
+                        "measObject_tree": {
+                          "measObjectEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "carrierFreq": "38900",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "1",
+                            "presenceAntennaPort1": "1",
+                            "neighCellConfig": "0",
+                            "measObjectEUTRA_offsetFreq": "15"
+                          }
+                        }
+                      }
+                    },
+                    "Item 5": {
+                      "MeasObjectToAddMod_element": {
+                        "measObjectId": "6",
+                        "per.extension_bit": "0",
+                        "per.choice_index": "0",
+                        "measObject": "0",
+                        "measObject_tree": {
+                          "measObjectEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "carrierFreq": "1314",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "1",
+                            "presenceAntennaPort1": "1",
+                            "neighCellConfig": "0",
+                            "measObjectEUTRA_offsetFreq": "15"
+                          }
+                        }
+                      }
+                    },
+                    "Item 6": {
+                      "MeasObjectToAddMod_element": {
+                        "measObjectId": "7",
+                        "per.extension_bit": "0",
+                        "per.choice_index": "0",
+                        "measObject": "0",
+                        "measObject_tree": {
+                          "measObjectEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "carrierFreq": "1374",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "1",
+                            "presenceAntennaPort1": "1",
+                            "neighCellConfig": "0",
+                            "measObjectEUTRA_offsetFreq": "15"
+                          }
+                        }
+                      }
+                    },
+                    "Item 7": {
+                      "MeasObjectToAddMod_element": {
+                        "measObjectId": "8",
+                        "per.extension_bit": "0",
+                        "per.choice_index": "0",
+                        "measObject": "0",
+                        "measObject_tree": {
+                          "measObjectEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "0",
+                            "carrierFreq": "1400",
+                            "per.enum_index": "15",
+                            "allowedMeasBandwidth": "1",
+                            "presenceAntennaPort1": "1",
+                            "neighCellConfig": "0",
+                            "measObjectEUTRA_offsetFreq": "15"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "reportConfigToRemoveList": "6",
+                  "reportConfigToRemoveList_tree": {
+                    "Item 0": {
+                      "ReportConfigId": "3"
+                    },
+                    "Item 1": {
+                      "ReportConfigId": "4"
+                    },
+                    "Item 2": {
+                      "ReportConfigId": "5"
+                    },
+                    "Item 3": {
+                      "ReportConfigId": "6"
+                    },
+                    "Item 4": {
+                      "ReportConfigId": "7"
+                    },
+                    "Item 5": {
+                      "ReportConfigId": "8"
+                    }
+                  },
+                  "reportConfigToAddModList": "2",
+                  "reportConfigToAddModList_tree": {
+                    "Item 0": {
+                      "ReportConfigToAddMod_element": {
+                        "reportConfigId": "1",
+                        "per.choice_index": "0",
+                        "reportConfig": "0",
+                        "reportConfig_tree": {
+                          "reportConfigEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.choice_index": "0",
+                            "triggerType": "0",
+                            "triggerType_tree": {
+                              "event_element": {
+                                "per.extension_bit": "0",
+                                "per.choice_index": "2",
+                                "eventId": "2",
+                                "eventId_tree": {
+                                  "eventA3_element": {
+                                    "a3_Offset": "6",
+                                    "reportOnLeave": "0"
+                                  }
+                                },
+                                "hysteresis": "0",
+                                "per.enum_index": "7",
+                                "timeToTrigger": "7"
+                              }
+                            },
+                            "per.enum_index": "7",
+                            "triggerQuantity": "0",
+                            "reportQuantity": "1",
+                            "maxReportCells": "8",
+                            "reportInterval": "2",
+                            "reportAmount": "7"
+                          }
+                        }
+                      }
+                    },
+                    "Item 1": {
+                      "ReportConfigToAddMod_element": {
+                        "reportConfigId": "2",
+                        "per.choice_index": "0",
+                        "reportConfig": "0",
+                        "reportConfig_tree": {
+                          "reportConfigEUTRA_element": {
+                            "per.extension_bit": "0",
+                            "per.choice_index": "0",
+                            "triggerType": "0",
+                            "triggerType_tree": {
+                              "event_element": {
+                                "per.extension_bit": "0",
+                                "per.choice_index": "4",
+                                "eventId": "4",
+                                "eventId_tree": {
+                                  "eventA5_element": {
+                                    "per.choice_index": "0",
+                                    "a5_Threshold1": "0",
+                                    "a5_Threshold1_tree": {
+                                      "threshold_RSRP": "35"
+                                    },
+                                    "a5_Threshold2": "0",
+                                    "a5_Threshold2_tree": {
+                                      "threshold_RSRP": "38"
+                                    }
+                                  }
+                                },
+                                "hysteresis": "0",
+                                "per.enum_index": "7",
+                                "timeToTrigger": "7"
+                              }
+                            },
+                            "per.enum_index": "7",
+                            "triggerQuantity": "0",
+                            "reportQuantity": "1",
+                            "maxReportCells": "8",
+                            "reportInterval": "2",
+                            "reportAmount": "7"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "measIdToAddModList": "8",
+                  "measIdToAddModList_tree": {
+                    "Item 0": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "1",
+                        "measObjectId": "1",
+                        "reportConfigId": "1"
+                      }
+                    },
+                    "Item 1": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "2",
+                        "measObjectId": "2",
+                        "reportConfigId": "2"
+                      }
+                    },
+                    "Item 2": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "3",
+                        "measObjectId": "3",
+                        "reportConfigId": "2"
+                      }
+                    },
+                    "Item 3": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "4",
+                        "measObjectId": "4",
+                        "reportConfigId": "2"
+                      }
+                    },
+                    "Item 4": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "5",
+                        "measObjectId": "5",
+                        "reportConfigId": "2"
+                      }
+                    },
+                    "Item 5": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "6",
+                        "measObjectId": "6",
+                        "reportConfigId": "2"
+                      }
+                    },
+                    "Item 6": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "7",
+                        "measObjectId": "7",
+                        "reportConfigId": "2"
+                      }
+                    },
+                    "Item 7": {
+                      "MeasIdToAddMod_element": {
+                        "measId": "8",
+                        "measObjectId": "8",
+                        "reportConfigId": "2"
+                      }
+                    }
+                  },
+                  "quantityConfig_element": {
+                    "per.extension_bit": "0",
+                    "per.optional_field_bit": "0",
+                    "quantityConfigEUTRA_element": {
+                      "per.optional_field_bit": "1",
+                      "per.extension_present_bit": "0",
+                      "per.enum_index": "4",
+                      "filterCoefficientRSRP": "4",
+                      "filterCoefficientRSRQ": "4"
+                    }
+                  },
+                  "per.choice_index": "1",
+                  "measGapConfig": "1",
+                  "measGapConfig_tree": {
+                    "measGapConfig.setup_element": {
+                      "per.extension_bit": "0",
+                      "per.choice_index": "1",
+                      "gapOffset": "1",
+                      "gapOffset_tree": {
+                        "gp1": "52"
+                      }
+                    }
+                  },
+                  "s_Measure": "80"
+                },
+                "mobilityControlInfo_element": {
+                  "per.extension_bit": "0",
+                  "per.optional_field_bit": "1",
+                  "targetPhysCellId": "448",
+                  "carrierFreq_element": {
+                    "per.optional_field_bit": "1",
+                    "dl_CarrierFreq": "38750",
+                    "ul_CarrierFreq": "38750"
+                  },
+                  "carrierBandwidth_element": {
+                    "per.optional_field_bit": "1",
+                    "per.enum_index": "5",
+                    "dl_Bandwidth": "5",
+                    "ul_Bandwidth": "5"
+                  },
+                  "additionalSpectrumEmission": "1",
+                  "per.enum_index": "4",
+                  "t304": "4",
+                  "newUE_Identity": "04:68",
+                  "radioResourceConfigCommon_element": {
+                    "per.extension_bit": "0",
+                    "per.optional_field_bit": "1",
+                    "rach_ConfigCommon_element": {
+                      "per.extension_bit": "0",
+                      "preambleInfo_element": {
+                        "per.optional_field_bit": "1",
+                        "per.enum_index": "9",
+                        "numberOfRA_Preambles": "9",
+                        "preamblesGroupAConfig_element": {
+                          "per.extension_bit": "0",
+                          "per.enum_index": "1",
+                          "sizeOfRA_PreamblesGroupA": "9",
+                          "messageSizeGroupA": "1",
+                          "messagePowerOffsetGroupB": "1"
+                        }
+                      },
+                      "powerRampingParameters_element": {
+                        "per.enum_index": "8",
+                        "powerRampingStep": "3",
+                        "preambleInitialReceivedTargetPower": "8"
+                      },
+                      "ra_SupervisionInfo_element": {
+                        "per.enum_index": "7",
+                        "preambleTransMax": "6",
+                        "ra_ResponseWindowSize": "7",
+                        "mac_ContentionResolutionTimer": "7"
+                      },
+                      "maxHARQ_Msg3Tx": "4"
+                    },
+                    "prach_Config_element": {
+                      "per.optional_field_bit": "1",
+                      "rootSequenceIndex": "120",
+                      "prach_ConfigInfo_element": {
+                        "prach_ConfigIndex": "3",
+                        "highSpeedFlag": "0",
+                        "zeroCorrelationZoneConfig": "6",
+                        "prach_FreqOffset": "88"
+                      }
+                    },
+                    "pdsch_ConfigCommon_element": {
+                      "referenceSignalPower": "-9",
+                      "p_b": "1"
+                    },
+                    "pusch_ConfigCommon_element": {
+                      "pusch_ConfigBasic_element": {
+                        "n_SB": "1",
+                        "per.enum_index": "0",
+                        "hoppingMode": "0",
+                        "pusch_HoppingOffset": "8",
+                        "enable64QAM": "0"
+                      },
+                      "ul_ReferenceSignalsPUSCH_element": {
+                        "groupHoppingEnabled": "0",
+                        "groupAssignmentPUSCH": "0",
+                        "sequenceHoppingEnabled": "0",
+                        "cyclicShift": "0"
+                      }
+                    },
+                    "phich_Config_element": {
+                      "per.enum_index": "2",
+                      "phich_Duration": "0",
+                      "phich_Resource": "2"
+                    },
+                    "pucch_ConfigCommon_element": {
+                      "per.enum_index": "0",
+                      "deltaPUCCH_Shift": "0",
+                      "nRB_CQI": "1",
+                      "nCS_AN": "0",
+                      "n1PUCCH_AN": "17"
+                    },
+                    "per.choice_index": "0",
+                    "soundingRS_UL_ConfigCommon": "0",
+                    "soundingRS_UL_ConfigCommon_tree": {
+                      "release_element": ""
+                    },
+                    "uplinkPowerControlCommon_element": {
+                      "p0_NominalPUSCH": "-80",
+                      "per.enum_index": "7",
+                      "alpha": "7",
+                      "p0_NominalPUCCH": "-105",
+                      "deltaFList_PUCCH_element": {
+                        "per.enum_index": "1",
+                        "deltaF_PUCCH_Format1": "1",
+                        "deltaF_PUCCH_Format1b": "0",
+                        "deltaF_PUCCH_Format2": "1",
+                        "deltaF_PUCCH_Format2a": "1",
+                        "deltaF_PUCCH_Format2b": "1"
+                      },
+                      "deltaPreambleMsg3": "2"
+                    },
+                    "antennaInfoCommon_element": {
+                      "per.enum_index": "1",
+                      "antennaPortsCount": "1"
+                    },
+                    "p_Max": "23",
+                    "tdd_Config_element": {
+                      "per.enum_index": "7",
+                      "subframeAssignment": "2",
+                      "specialSubframePatterns": "7"
+                    },
+                    "per.enum_index": "0",
+                    "ul_CyclicPrefixLength": "0"
+                  },
+                  "rach_ConfigDedicated_element": {
+                    "ra_PreambleIndex": "58",
+                    "ra_PRACH_MaskIndex": "0"
+                  }
+                },
+                "radioResourceConfigDedicated_element": {
+                  "per.extension_bit": "0",
+                  "per.optional_field_bit": "1",
+                  "per.sequence_of_length": "2",
+                  "srb_ToAddModList": "2",
+                  "srb_ToAddModList_tree": {
+                    "Item 0": {
+                      "SRB_ToAddMod_element": {
+                        "per.extension_bit": "0",
+                        "per.optional_field_bit": "1",
+                        "srb_Identity": "1",
+                        "per.choice_index": "0",
+                        "rlc_Config": "0",
+                        "rlc_Config_tree": {
+                          "per.extension_bit": "0",
+                          "per.choice_index": "0",
+                          "explicitValue": "0",
+                          "explicitValue_tree": {
+                            "am_element": {
+                              "ul_AM_RLC_element": {
+                                "per.enum_index": "6",
+                                "t_PollRetransmit": "9",
+                                "pollPDU": "7",
+                                "pollByte": "0",
+                                "maxRetxThreshold": "6"
+                              },
+                              "dl_AM_RLC_element": {
+                                "per.enum_index": "0",
+                                "t_Reordering": "7",
+                                "t_StatusProhibit": "0"
+                              }
+                            }
+                          }
+                        },
+                        "logicalChannelConfig": "0",
+                        "logicalChannelConfig_tree": {
+                          "explicitValue_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "1",
+                            "ul_SpecificParameters_element": {
+                              "per.optional_field_bit": "1",
+                              "priority": "1",
+                              "per.enum_index": "4",
+                              "prioritisedBitRate": "7",
+                              "bucketSizeDuration": "4",
+                              "logicalChannelGroup": "0"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "Item 1": {
+                      "SRB_ToAddMod_element": {
+                        "per.extension_bit": "0",
+                        "per.optional_field_bit": "1",
+                        "srb_Identity": "2",
+                        "per.choice_index": "0",
+                        "rlc_Config": "0",
+                        "rlc_Config_tree": {
+                          "per.extension_bit": "0",
+                          "per.choice_index": "0",
+                          "explicitValue": "0",
+                          "explicitValue_tree": {
+                            "am_element": {
+                              "ul_AM_RLC_element": {
+                                "per.enum_index": "6",
+                                "t_PollRetransmit": "9",
+                                "pollPDU": "7",
+                                "pollByte": "0",
+                                "maxRetxThreshold": "6"
+                              },
+                              "dl_AM_RLC_element": {
+                                "per.enum_index": "0",
+                                "t_Reordering": "7",
+                                "t_StatusProhibit": "0"
+                              }
+                            }
+                          }
+                        },
+                        "logicalChannelConfig": "0",
+                        "logicalChannelConfig_tree": {
+                          "explicitValue_element": {
+                            "per.extension_bit": "0",
+                            "per.optional_field_bit": "1",
+                            "ul_SpecificParameters_element": {
+                              "per.optional_field_bit": "1",
+                              "priority": "1",
+                              "per.enum_index": "4",
+                              "prioritisedBitRate": "7",
+                              "bucketSizeDuration": "4",
+                              "logicalChannelGroup": "0"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "drb_ToAddModList": "2",
+                  "drb_ToAddModList_tree": {
+                    "Item 0": {
+                      "DRB_ToAddMod_element": {
+                        "per.extension_bit": "0",
+                        "per.optional_field_bit": "1",
+                        "eps_BearerIdentity": "5",
+                        "drb_Identity": "1",
+                        "pdcp_Config_element": {
+                          "per.extension_bit": "0",
+                          "per.optional_field_bit": "0",
+                          "per.enum_index": "7",
+                          "discardTimer": "7",
+                          "rlc_AM_element": {
+                            "statusReportRequired": "1"
+                          },
+                          "per.choice_index": "0",
+                          "headerCompression": "0",
+                          "headerCompression_tree": {
+                            "notUsed_element": ""
+                          }
+                        },
+                        "per.choice_index": "0",
+                        "rlc_Config": "0",
+                        "rlc_Config_tree": {
+                          "am_element": {
+                            "ul_AM_RLC_element": {
+                              "per.enum_index": "7",
+                              "t_PollRetransmit": "25",
+                              "pollPDU": "2",
+                              "pollByte": "1",
+                              "maxRetxThreshold": "7"
+                            },
+                            "dl_AM_RLC_element": {
+                              "per.enum_index": "10",
+                              "t_Reordering": "8",
+                              "t_StatusProhibit": "10"
+                            }
+                          }
+                        },
+                        "logicalChannelIdentity": "3",
+                        "logicalChannelConfig_element": {
+                          "per.extension_bit": "0",
+                          "per.optional_field_bit": "1",
+                          "ul_SpecificParameters_element": {
+                            "per.optional_field_bit": "1",
+                            "priority": "1",
+                            "per.enum_index": "4",
+                            "prioritisedBitRate": "6",
+                            "bucketSizeDuration": "4",
+                            "logicalChannelGroup": "0"
+                          }
+                        }
+                      }
+                    },
+                    "Item 1": {
+                      "DRB_ToAddMod_element": {
+                        "per.extension_bit": "0",
+                        "per.optional_field_bit": "1",
+                        "eps_BearerIdentity": "7",
+                        "drb_Identity": "2",
+                        "pdcp_Config_element": {
+                          "per.extension_bit": "0",
+                          "per.optional_field_bit": "0",
+                          "per.enum_index": "0",
+                          "discardTimer": "0",
+                          "rlc_AM_element": {
+                            "statusReportRequired": "1"
+                          },
+                          "per.choice_index": "0",
+                          "headerCompression": "0",
+                          "headerCompression_tree": {
+                            "notUsed_element": ""
+                          }
+                        },
+                        "per.choice_index": "0",
+                        "rlc_Config": "0",
+                        "rlc_Config_tree": {
+                          "am_element": {
+                            "ul_AM_RLC_element": {
+                              "per.enum_index": "7",
+                              "t_PollRetransmit": "25",
+                              "pollPDU": "2",
+                              "pollByte": "1",
+                              "maxRetxThreshold": "7"
+                            },
+                            "dl_AM_RLC_element": {
+                              "per.enum_index": "10",
+                              "t_Reordering": "8",
+                              "t_StatusProhibit": "10"
+                            }
+                          }
+                        },
+                        "logicalChannelIdentity": "4",
+                        "logicalChannelConfig_element": {
+                          "per.extension_bit": "0",
+                          "per.optional_field_bit": "1",
+                          "ul_SpecificParameters_element": {
+                            "per.optional_field_bit": "1",
+                            "priority": "9",
+                            "per.enum_index": "4",
+                            "prioritisedBitRate": "6",
+                            "bucketSizeDuration": "4",
+                            "logicalChannelGroup": "3"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "per.choice_index": "0",
+                  "mac_MainConfig": "0",
+                  "mac_MainConfig_tree": {
+                    "explicitValue_element": {
+                      "per.extension_bit": "0",
+                      "per.optional_field_bit": "1",
+                      "ul_SCH_Config_element": {
+                        "per.optional_field_bit": "1",
+                        "per.enum_index": "0",
+                        "maxHARQ_Tx": "3",
+                        "periodicBSR_Timer": "0",
+                        "retxBSR_Timer": "0",
+                        "ttiBundling": "0"
+                      },
+                      "per.choice_index": "1",
+                      "drx_Config": "0",
+                      "drx_Config_tree": {
+                        "dRX_Config.release_element": ""
+                      },
+                      "per.enum_index": "7",
+                      "timeAlignmentTimerDedicated": "7",
+                      "phr_Config": "1",
+                      "phr_Config_tree": {
+                        "mAC_MainConfig.phr_Config.setup_element": {
+                          "per.enum_index": "1",
+                          "periodicPHR_Timer": "5",
+                          "prohibitPHR_Timer": "5",
+                          "dl_PathlossChange": "1"
+                        }
+                      }
+                    }
+                  },
+                  "physicalConfigDedicated_element": {
+                    "per.extension_bit": "1",
+                    "per.optional_field_bit": "0",
+                    "pdsch_ConfigDedicated_element": {
+                      "per.enum_index": "4",
+                      "p_a": "4"
+                    },
+                    "pucch_ConfigDedicated_element": {
+                      "per.optional_field_bit": "1",
+                      "per.choice_index": "0",
+                      "ackNackRepetition": "0",
+                      "ackNackRepetition_tree": {
+                        "release_element": ""
+                      },
+                      "per.enum_index": "0",
+                      "tdd_AckNackFeedbackMode": "0"
+                    },
+                    "pusch_ConfigDedicated_element": {
+                      "betaOffset_ACK_Index": "5",
+                      "betaOffset_RI_Index": "0",
+                      "betaOffset_CQI_Index": "8"
+                    },
+                    "uplinkPowerControlDedicated_element": {
+                      "per.optional_field_bit": "1",
+                      "p0_UE_PUSCH": "0",
+                      "per.enum_index": "4",
+                      "deltaMCS_Enabled": "0",
+                      "accumulationEnabled": "1",
+                      "p0_UE_PUCCH": "0",
+                      "pSRS_Offset": "3",
+                      "per.extension_present_bit": "0",
+                      "filterCoefficient": "4"
+                    },
+                    "per.choice_index": "1",
+                    "tpc_PDCCH_ConfigPUCCH": "1",
+                    "tpc_PDCCH_ConfigPUCCH_tree": {
+                      "tPC_PDCCH_Config.setup_element": {
+                        "tpc_RNTI": "04:c8",
+                        "per.choice_index": "0",
+                        "tpc_Index": "0",
+                        "tpc_Index_tree": {
+                          "indexOfFormat3": "1"
+                        }
+                      }
+                    },
+                    "tpc_PDCCH_ConfigPUSCH": "1",
+                    "tpc_PDCCH_ConfigPUSCH_tree": {
+                      "tPC_PDCCH_Config.setup_element": {
+                        "tpc_RNTI": "04:cd",
+                        "per.choice_index": "0",
+                        "tpc_Index": "0",
+                        "tpc_Index_tree": {
+                          "indexOfFormat3": "1"
+                        }
+                      }
+                    },
+                    "cqi_ReportConfig_element": {
+                      "per.optional_field_bit": "1",
+                      "nomPDSCH_RS_EPRE_Offset": "0",
+                      "per.choice_index": "1",
+                      "cqi_ReportPeriodic": "1",
+                      "cqi_ReportPeriodic_tree": {
+                        "cQI_ReportPeriodic.setup_element": {
+                          "per.optional_field_bit": "1",
+                          "cqi_PUCCH_ResourceIndex": "0",
+                          "cqi_pmi_ConfigIndex": "158",
+                          "per.choice_index": "0",
+                          "cqi_FormatIndicatorPeriodic": "0",
+                          "cqi_FormatIndicatorPeriodic_tree": {
+                            "widebandCQI_element": ""
+                          },
+                          "ri_ConfigIndex": "161",
+                          "simultaneousAckNackAndCQI": "1"
+                        }
+                      }
+                    },
+                    "soundingRS_UL_ConfigDedicated": "0",
+                    "soundingRS_UL_ConfigDedicated_tree": {
+                      "release_element": ""
+                    },
+                    "antennaInfo": "0",
+                    "antennaInfo_tree": {
+                      "explicitValue_element": {
+                        "per.optional_field_bit": "1",
+                        "per.enum_index": "3",
+                        "transmissionMode": "3",
+                        "per.choice_index": "0",
+                        "codebookSubsetRestriction": "2",
+                        "codebookSubsetRestriction_tree": {
+                          "n2TxAntenna_tm4": "fc"
+                        },
+                        "ue_TransmitAntennaSelection": "0",
+                        "ue_TransmitAntennaSelection_tree": {
+                          "release_element": ""
+                        }
+                      }
+                    },
+                    "schedulingRequestConfig": "1",
+                    "schedulingRequestConfig_tree": {
+                      "schedulingRequestConfig.setup_element": {
+                        "sr_PUCCH_ResourceIndex": "16",
+                        "sr_ConfigIndex": "27",
+                        "sr_ConfigIndex_tree": {
+                          "sr_Periodicity": "20",
+                          "sr_SubframeOffset": "12"
+                        },
+                        "per.enum_index": "4",
+                        "dsr_TransMax": "4"
+                      }
+                    },
+                    "per.small_number_bit": "0",
+                    "per.num_sequence_extensions": "10",
+                    "per.extension_present_bit": "0",
+                    "per.open_type_length": "2",
+                    "pucch_ConfigDedicated_v1020_element": {
+                      "per.optional_field_bit": "0"
+                    }
+                  }
+                },
+                "securityConfigHO_element": {
+                  "per.extension_bit": "0",
+                  "per.choice_index": "0",
+                  "handoverType": "0",
+                  "handoverType_tree": {
+                    "intraLTE_element": {
+                      "per.optional_field_bit": "1",
+                      "securityAlgorithmConfig_element": {
+                        "per.extension_present_bit": "0",
+                        "per.enum_index": "1",
+                        "cipheringAlgorithm": "1",
+                        "integrityProtAlgorithm": "1"
+                      },
+                      "keyChangeIndicator": "0",
+                      "nextHopChainingCount": "2"
+                    }
+                  }
+                },
+                "nonCriticalExtension_element": {
+                  "per.optional_field_bit": "1",
+                  "nonCriticalExtension_element": {
+                    "per.optional_field_bit": "0",
+                    "per.enum_index": "0",
+                    "fullConfig_r9": "0"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "packet_type": "LTE",
+  "packet_time_relative": "53.016873000",
+  "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
+  "DL_DCCH_Message_element": {
+    "per.choice_index": "0",
+    "dL_DCCH_Message.message": "0",
+    "dL_DCCH_Message.message_tree": {
+      "per.choice_index": "1",
+      "c1": "1",
+      "c1_tree": {
+        "dlInformationTransfer_element": {
+          "rrc_TransactionIdentifier": "0",
+          "per.choice_index": "0",
+          "criticalExtensions": "0",
+          "criticalExtensions_tree": {
+            "per.choice_index": "0",
+            "c1": "0",
+            "c1_tree": {
+              "dlInformationTransfer_r8_element": {
+                "per.optional_field_bit": "1",
+                "per.choice_index": "0",
+                "dedicatedInfoType": "0",
+                "dedicatedInfoType_tree": {
+                  "per.octet_string_length": "54",
+                  "dedicatedInfoNAS": "27:fd:05:9a:2c:0d:79:41:db:0e:41:b0:bb:b4:e3:ad:2d:bd:05:2d:e9:00:91:2f:cb:33:48:74:49:f1:f6:55:88:77:e4:27:fc:b0:4e:e8:69:c9:03:b0:43:28:e6:88:02:1f:13:4e:bc:02",
+                  "dedicatedInfoNAS_tree": {
+                    "nas-eps": {
+                      "nas-eps.security_header_type": "2",
+                      "gsm_a.L3_protocol_discriminator": "0x07",
+                      "nas-eps.msg_auth_code": "0xfd059a2c",
+                      "nas-eps.seq_no": "13",
+                      "nas-eps.ciphered_msg": "79:41:db:0e:41:b0:bb:b4:e3:ad:2d:bd:05:2d:e9:00:91:2f:cb:33:48:74:49:f1:f6:55:88:77:e4:27:fc:b0:4e:e8:69:c9:03:b0:43:28:e6:88:02:1f:13:4e:bc:02"
+                    }
+                  }
+                },
+                "nonCriticalExtension_element": {
+                  "per.optional_field_bit": "0"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
