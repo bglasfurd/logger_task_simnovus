@@ -2,6 +2,8 @@ version: '3.8'
 services:
   packet-cleaner:
     build: .
+    ports:
+      - "8000:8000"
     volumes:
       # Sync current folder so you see the "packet_files" output on your Mac
       - .:/app

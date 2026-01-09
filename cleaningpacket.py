@@ -199,6 +199,14 @@ def process_pcap(input_pcap: str):
             "packet_number": idx,
             "time_relative": relative_time
         })
+        from database.models import insertPacket
+
+        insertPacket(
+            filename="xx",
+            time=relative_time ,
+            info=filename,
+            json_content=json.dumps(cleaned)
+        )
 
     return {
         "total_packets": len(generated),

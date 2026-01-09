@@ -14,3 +14,15 @@ def createTables():
 
     conn.commit()
     conn.close()
+
+def insertPacket(filename, time, info, json_content):
+    conn = getConnection()
+    cursor = conn.cursor()
+
+    cursor.execute("""
+        INSERT INTO packets (filename, time, info, json_content)
+        VALUES (?, ?, ?, ?)
+    """, (filename, time, info, json_content))
+
+    conn.commit()
+    conn.close()

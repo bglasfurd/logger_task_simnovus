@@ -1,24 +1,25 @@
 from fastapi import FastAPI, UploadFile, File
 import shutil
-import os
-import uuid
 from cleaningpacket import process_pcap
+from database.models import createTables
+import os
 
 app = FastAPI()
 
-UPLOAD_DIR = "/tmp/pcaps"
-os.makedirs(UPLOAD_DIR, exist_ok=True)
+createTables()
 
 @app.post("/upload")
-async def upload_file(file: UploadFile = File(...)):
-    unique_filename = f"{uuid.uuid4()}_{file.filename}"
-    path = os.path.join(UPLOAD_DIR, unique_filename)
+async def upload_pcap(file: UploadFile = File(...)):
+    # ✅ Ensure uploads directory exists
+    os.makedirs("uploads", exist_ok=True)
 
-    with open(path, "wb") as f:
-        shutil.copyfileobj(file.file, f)
+    file_path = f"uploads/{file.filename}"
 
-    result = process_pcap(path)
+    with open(file_path, "wb") as buffer:
+        shutil.copyfileobj(file.file, buffer)
+
+    result = process_pcap(file_path)
+
     return {
-        "uploaded_file": file.filename,
-        "result": result
+        "summary": result
     }
