@@ -162,24 +162,11 @@ def process_pcap(input_pcap: str):
 
     for idx, packet in enumerate(packets, start=1):
         layers = packet.get("_source", {}).get("layers", {})
-        
-        # 1. Get LTE Data
         lte_rrc = layers.get("lte_rrc")
         if not lte_rrc:
             continue
 
-        # 2. Get Relative Time (NEW STEP)
-        frame_layer = layers.get("frame", {})
-        relative_time = frame_layer.get("frame.time_relative", "unknown")
-
-        # 3. Clean Data
         cleaned = clean_keys(lte_rrc)
-        
-        # 4. Insert Time into Cleaned Data (NEW STEP)
-        # We insert it at the top of the dictionary
-        cleaned = {"packet_time_relative": relative_time, **cleaned}
-
-        # 5. Determine Filename
         base = get_packet_name(cleaned)
 
         if base:
@@ -196,8 +183,7 @@ def process_pcap(input_pcap: str):
 
         generated.append({
             "filename": filename,
-            "packet_number": idx,
-            "time_relative": relative_time
+            "packet_number": idx
         })
 
     return {
@@ -210,6 +196,5 @@ def process_pcap(input_pcap: str):
 # ================= STANDALONE RUN =================
 
 if __name__ == "__main__":
-    # Ensure this filename matches your actual file
     result = process_pcap("Airtel-log's.pcap  .pcapng")
     print(json.dumps(result, indent=2))
