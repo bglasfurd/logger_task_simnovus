@@ -1,4 +1,5 @@
 {
+  "packet_time_relative": "0.899154000",
   "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
   "BCCH_DL_SCH_Message_element": {
     "per.choice_index": "0",
@@ -42,7 +43,9 @@
                       "Item 2": {
                         "MCC_MNC_Digit": "1"
                       }
-                    }
+                    },
+                    "e212.mcc": "405",
+                    "e212.mnc": "86"
                   },
                   "per.enum_index": "1",
                   "cellReservedForOperatorUse": "1"

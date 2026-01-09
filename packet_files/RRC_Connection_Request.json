@@ -1,4 +1,5 @@
 {
+  "packet_time_relative": "0.899476000",
   "lte_rrc": "LTE Radio Resource Control (RRC) protocol",
   "UL_CCCH_Message_element": {
     "per.choice_index": "0",
